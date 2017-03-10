@@ -103,7 +103,7 @@ I started contributing to Sunpy about a month ago. I remember my first interacti
 * I would like to upload some video lectures and presentations previously being produced from the community on the website.
 * I would also add some more content about the instruments used here, and also some links for resources related to various issues. I would also add more about some of the core features of the latest version, so that new users can get a better understanding of the software.
 |-
-|* Implement a registry of SunPy Affiliated packages on the website || * I would also add more about some of the core features of the latest version, so that new users can get a better understanding of the software. 
+| Implement a registry of SunPy Affiliated packages on the website || * I would also add more about some of the core features of the latest version, so that new users can get a better understanding of the software. 
 |-
 |} 
 
