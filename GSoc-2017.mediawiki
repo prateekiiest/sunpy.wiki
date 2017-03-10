@@ -132,27 +132,46 @@ Some of them include:
 ** [https://github.com/TheAlgorithms/Python The Algorithms] - [https://github.com/TheAlgorithms/Python/graphs/contributors My Contribution to this repository]
 ** [https://github.com/MrBlaise/learnpython Python Algorithms] - [https://github.com/MrBlaise/learnpython/graphs/contributors My Contribution to this repository]
 ** [https://github.com/geekcomputers/Python GeekComputers] - [https://github.com/geekcomputers/Python/commits?author=prateekiiest My Contribution to this repository] 
-          
+       
       
 * '''My Contribution to Sunpy so far'''
-** ''Pull Requests'' 
-*** [https://github.com/sunpy/sunpy/pull/2010 Update dimensions metadata when resampling a map] 
-*** [https://github.com/sunpy/sunpy/pull/2011 Updated tests for resampling Generic Map and some documentation in the Sunpy/data/test.]
-***
+{|
+| '''Pull Requests Opened'''   ||  '''Corresponding Issues'''
+|-
+|* [https://github.com/sunpy/sunpy/pull/2010 Update dimensions metadata when resampling a map: ''#2010'']   ||  [https://github.com/sunpy/sunpy/issues/1870 #1870 Update dimensions metadata when resampling a map]
+|-
+|* [https://github.com/sunpy/sunpy/pull/2011 Updated some documentation in the Sunpy/data/test: ''#2011'']   ||   [https://github.com/sunpy/sunpy/issues/732 #732 database tests depend on data/tests dir]
+|-
+|* [https://github.com/sunpy/sunpy/pull/2029 Update time.py Removed extract_time: ''#2029'']   || [https://github.com/sunpy/sunpy/issues/2024 #2024 Remove extract_time function]
+|-
+|* [https://github.com/sunpy/sunpy/pull/2022 Update rescale.py #2022]   || [https://github.com/sunpy/sunpy/issues/2020  #2020 reshape_image_to_4d_superpixel array seems broken]
+|-
+|}
 
 
 
+{| 
+| '''Issues Opened '''
+|-
+|* [https://github.com/sunpy/sunpy/issues/2020  reshape_image_to_4d_superpixel array seems broken : #2020]
+|-
+|* [https://github.com/sunpy/sunpy/issues/2031 AttributeError for BufferedIOBase while running python setup.py build_docs -o : #2031]
+|-
+|}
   
+---------------------
 
-9.   **TIMELINE**
+=== TIMELINE ===
       
 {|
- |  Orange    ||   Apple   ||   more
- |-
- |   Bread    ||   Pie     ||   more
- |-
- |   Butter   || Ice cream ||  and more
- |}
+|  '''Time Period'''    ||             '''                My Work'''    
+|-
+| 4 May - 29 May (Community Bonding Period)    ||  I will dedicate this time to knowing more about the project, the project code base, seeking answers about in which way -(bug fixes, tutorials, Installation Guides) and what themes my mentors want me to improve the website and the documentation. I would also want to work on which portions in the documentation, new contributors may face any issue and accordingly update that in the documentation.
+    
+|-
+| 30 May - 24 June(Work Period)   ||  
+|-
+|}
 
 
        
