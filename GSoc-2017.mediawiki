@@ -1,0 +1,190 @@
+== Organization: SunPy in OpenAstronomy ==
+
+
+=== SunPy Docs, Website Upgrades ===
+
+
+
+----------------------
+
+----
+
+'''Student Information'''
+
+* Name: ''Prateek Chanda''
+
+* Time Zone : ''+05:30 GMT''
+
+* IRC Handle: ''prateekiiest''
+
+* Github ID: [https://github.com/prateekiiest prateekiiest]
+
+*     LinkedIn: [https://www.linkedin.com/in/prateek-chanda-iiest/ My LinkedIn Profile]
+*      Messaging:  ''Google Hangout prateekkol21@gmail.com or  prateek.dd2015@cs.iiests.ac.in''
+
+
+----
+
+'''University and Education'''
+
+*     University: ''Indian Institute of Engineering Science and Technology, Shibpur''
+
+*        Major: ''Computer Science and Engineering''
+
+*        Current Academic Year : ''Second Year''
+
+*       Graduate Year: ''2019''
+
+----
+
+'''Programming Experience'''
+
+* ''Intermediate in  C language.''
+
+*  ''Intermediate knowledge of Python for Data Science and Statistical Analysis.''
+
+*  ''I am currently working on a Project to create a high altitude experimental probe which would gather data about    the atmosphere at a height of 50 km and also send live feed data about the horizon and the earth from that   height.The Project is currently being funded by University of Boston.   [https://iiestastrophel.wordpress.com/project-horizon/  Project Horizon]''
+
+
+
+
+*   ''I am comfortable in doing programs in Python. I did two major projects on Machine Learning in Python which majorly  uses statistical analysis (pandas, numpy) and the use of Jupyter Notebook. These were  project works for Udacity Machine Learning Nanodegree:''
+**  [https://github.com/prateekiiest/titanic_survival_exploration Titanic Survival Exploration]
+**  [https://github.com/prateekiiest/boston_housing Boston Housing]
+                
+*   ''Intermediate knowledge about CSS, PHP.''
+*   ''I have contributed to some projects on Algorithms. Hence I am comfortable in working with Git and using Github.''
+*   ''An active coder on [https://www.hackerrank.com/prateekkol2103 Hackerrank] and [https://www.hackerearth.com/@prateekkol21/ HackerEarth].
+----
+
+'''Proposal Abstract'''
+
+*  ''I intend to take up the SunPy Gallery, Docs, Website upgrades idea. This would involve some research on the SunPy existing tutorials i.e. Lightcurve tutorial, SunPy overview and SunPy 0.6 Release Preview (which support Jupyter )as well as on the existing map and Lightcurves  submodules, data clipping, masking, map cubing etc.''
+
+*   ''Also it would involve improving the SunPy documentation making it more interactive for new users. Inserting more information on these      Plotting in SunPy, Time in SunPy,Region of interest, Customizing SunPy)
+would be my aim.''
+
+*  The work on the website of SunPy involves writing blogs improving documentation.
+
+*  For plotting I would use Matplotlib.
+
+*  I did checkout the [SEP\_007](https://github.com/hemantkhatri27/sunpy-SEP) so I am pretty familiar with what.
+has been done till now on SunPy.[SEP\_007](https://github.com/sunpy/sunpy-SEP) The proposal makes an API change, which will move LightCurve to follow the API of the Map submodule.
+
+
+---------
+
+'''Software Packages  to be used''' 
+
+* ''Numpy'' : Since, the project involves working with scientific data. This requires the use of Numpy .
+* ''Matplotlib'' : It will be used for plotting lightcurves as well as is essential when changing a bit of data of maps submodule.      
+* ''Sphinx'' : Sphinx is a tool that allows us to create as many restructured documents as we want and then it merges them together into a single website or a book.It uses HTML, LaTeX as its output format. I do have a good knowledge of HTML,LaTeX and have started using Sphinx as well.    
+
+* Since Scipy,Astropy are dependencies of SunPy, I might need them while working on the project.
+          
+
+
+ 
+
+'''How will I complete the Project'''
+
+          I started  looking into SunPy about 2-3 weeks back. I was
+          pretty active on IRC asking out mentors about SunPy. I am pretty
+          familiar with the software now. My main task is to look into all the
+          things I could do with Jupyter Notebooks(as I don’t know much about it).
+          On the programming part, I keep looking into Python Docs, Edx courses.
+
+          I will go through the documentation again and again so that I
+          can make it better and better. Since the topic in spotlight is
+          LightCurves so I will try to add to the documentation of LightCurves as
+          much as possible.
+
+          I am a beginner and did go through SunPy documentation lately,
+          so I remember on which topics I faced issues so will try to include them
+          so that new users don't face the issues I faced
+
+          The website's gallery tab is in beta version so I will try to
+          improve the gallery and also if I am able to do major changes to SunPy ,
+          I will try preparing SunPy enhancement proposals(SEP).
+
+ 
+------------
+ 
+
+'''Benefits to the Community'''
+
+          Since I started my journey of development in SunPy lately I
+          might be able to address more issues that beginners face than someone
+          else. The website of SunPy is still in development state until the
+          completion of my project it would be in a better state than it is at
+          present. Small things that otherwise may not come into notice of
+          developers will be solved as my main aim would be to work on
+          documentation, website etc.
+-------------
+
+'''Hackathons and Open Source experience'''
+
+* '''Go-Hack Idea 2016''': I participated in Go-Hack Idea in 2016 where I proposed an idea on smart home security systems along with some small implementations using Adruino, Raspberry Pi. [https://go-hack.hackerearth.com/sprints/go-hack-1/dashboard/RedHats/idea/ My Idea]
+
+* '''Contributing to Organisations like The Algorithms''': I had been contributing to some open source organisations and repositories for the past two years. 
+Some of them include:
+** [https://github.com/codeIIEST/Algorithms CODEIIEST]  - [https://github.com/codeIIEST/Algorithms/graphs/contributors My Contribution to this repository]
+** [https://github.com/TheAlgorithms/Python The Algorithms] - [https://github.com/TheAlgorithms/Python/graphs/contributors My Contribution to this repository]
+** [https://github.com/MrBlaise/learnpython Python Algorithms] - [https://github.com/MrBlaise/learnpython/graphs/contributors My Contribution to this repository]
+** [https://github.com/geekcomputers/Python GeekComputers] - [https://github.com/geekcomputers/Python/commits?author=prateekiiest My Contribution to this repository] 
+          
+      
+* '''My Contribution to Sunpy so far'''
+** ''Pull Requests'' 
+*** [https://github.com/sunpy/sunpy/pull/2010 Update dimensions metadata when resampling a map] 
+*** [https://github.com/sunpy/sunpy/pull/2011 Updated tests for resampling Generic Map and some documentation in the Sunpy/data/test.]
+***
+
+
+
+  
+
+9.   **TIMELINE**
+      
+{|
+ |  Orange    ||   Apple   ||   more
+ |-
+ |   Bread    ||   Pie     ||   more
+ |-
+ |   Butter   || Ice cream ||  and more
+ |}
+
+
+       
+10.    **Commitments**
+
+I have my end Semester exams from 15 April – 8 May so I won’t be able to
+devote most of the time to the project. Still I would try my best to take out 2-3 hours a
+day for the project.
+
+Also due to a family function in mid-June I might take 2 days off.
+Rest I have no other summer plans so would be working around 6-7 hours a
+day making it around 35-40 hours a week. I have 24\*7 access to
+high-speed  internet. I have not participated in GSoC before and I am
+not applying to any other organization .
+
+11.   **About  Me**
+
+I am a first-year Undergrad at The LNM Institute of Information
+Technology, Jaipur, India.
+
+My interests are Data science, Problem solving. I also took a course in
+Discrete Mathematical Structures, Shell Programming . My open Source
+journey began from November 2015 when I participated in Google Code-In.
+Though I didn’t contribute much but I learned the basics of open source
+i.e. Git, IRC etc. Other than Python I am pretty good at C
+programming and also used it recently for my research project about
+which I had mentioned earlier in this document. On the non-technical
+side, I am a Badminton Player. 
+
+12.   **Eligibility**
+
+Yes, I am eligible to receive payments from Google. To contact feel free to drop me a mail
+on [hemant.skhatri@gmail.com](mailto:hemant.skhatri@gmail.com) .
+
+
