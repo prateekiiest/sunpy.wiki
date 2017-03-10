@@ -1,7 +1,7 @@
 == Organization: SunPy in OpenAstronomy ==
 
 
-=== SunPy Docs, Website Upgrades ===
+== SunPy Docs, Website Upgrades ==
 
 
 
@@ -9,122 +9,113 @@
 
 ----
 
-'''Student Information'''
+=== Student Information ===
 
-* Name: ''Prateek Chanda''
+* Name: Prateek Chanda
 
-* Time Zone : ''+05:30 GMT''
+* Time Zone : +05:30 GMT
 
-* IRC Handle: ''prateekiiest''
+* IRC Handle: prateekiiest
 
 * Github ID: [https://github.com/prateekiiest prateekiiest]
 
 *     LinkedIn: [https://www.linkedin.com/in/prateek-chanda-iiest/ My LinkedIn Profile]
-*      Messaging:  ''Google Hangout prateekkol21@gmail.com or  prateek.dd2015@cs.iiests.ac.in''
+*     Mail:  Google Hangout prateekkol21@gmail.com or  prateek.dd2015@cs.iiests.ac.in
 
 
 ----
 
-'''University Information'''
+=== University Information ===
 
-*     University: ''Indian Institute of Engineering Science and Technology, Shibpur''
+*     University: Indian Institute of Engineering Science and Technology, Shibpur
 
-*        Major: ''Computer Science and Engineering''
+*        Major: Computer Science and Engineering
 
-*        Current Academic Year : ''Second Year''
+*        Current Academic Year : Second Year
 
-*       Graduate Year: ''2019''
+*       Graduate Year: 2019
 
 ----
 
-'''Experience In Programming'''
+=== Experience In Programming ===
 
 
-*  ''Intermediate knowledge of Python for Data Science and Statistical Analysis.''
+*  Intermediate knowledge of Python for Data Science and Statistical Analysis.
 
-*  ''I am currently working on a Project to create a high altitude experimental probe which would gather data about    the atmosphere at a height of 50 km and also send live feed data about the horizon and the earth from that   height.The Project is currently being funded by University of Boston.   [https://iiestastrophel.wordpress.com/project-horizon/  Project Horizon]''
+*  I am currently working on a Project to create a high altitude experimental probe which would gather data about    the atmosphere at a height of 50 km and also send live feed data about the horizon and the earth from that   height.The Project is currently being funded by University of Boston.   [https://iiestastrophel.wordpress.com/project-horizon/  Project Horizon]
 
 
-*   ''I am comfortable in doing programs in Python. I did two major projects on Machine Learning in Python which majorly  uses statistical analysis (pandas, numpy) and the use of Jupyter Notebook. These were  project works for Udacity Machine Learning Nanodegree:''
+*   I am comfortable in doing programs in Python. I did two major projects on Machine Learning in Python which majorly  uses statistical analysis (pandas, numpy) and the use of Jupyter Notebook. These were  project works for Udacity Machine Learning Nanodegree:
 **  [https://github.com/prateekiiest/titanic_survival_exploration Titanic Survival Exploration]
 **  [https://github.com/prateekiiest/boston_housing Boston Housing]
                 
-*   ''Intermediate knowledge about CSS, PHP.''
-*   ''I have contributed to some projects on Algorithms. Hence I am comfortable in working with Git and using Github.''
-*   ''An active coder on [https://www.hackerrank.com/prateekkol2103 Hackerrank] and [https://www.hackerearth.com/@prateekkol21/ HackerEarth].
+*   Intermediate knowledge about CSS, PHP.
+*   I have contributed to some projects on Algorithms. Hence I am comfortable in working with Git and using Github.
+*   An active coder on [https://www.hackerrank.com/prateekkol2103 Hackerrank] and [https://www.hackerearth.com/@prateekkol21/ HackerEarth].
+
 ----
 
 
-'''Proposal Abstract'''
+=== Proposal Abstract ===
 
-*  ''I intend to take up the SunPy Gallery, Docs, Website upgrades idea. This would involve some research on the SunPy existing tutorials i.e. Lightcurve tutorial, SunPy overview and SunPy 0.6 Release Preview (which support Jupyter )as well as on the existing map and Lightcurves  submodules, data clipping, masking, map cubing etc.''
+*  I intend to take up the Sunpy Website Improvement idea. This would include designing a new look for both the website and the documentation implementing this as a general website theme and as a sphinx theme for the documentation.
 
-*   ''Also it would involve improving the SunPy documentation making it more interactive for new users. Inserting more information on these.''
+*  It would involve improving the SunPy documentation making it more interactive for new users, by adding more information, tutorial examples, presentations and videos on Sunpy.
 
-*  The work on the website of SunPy involves writing blogs improving documentation.
+* It would  also include the improvement of the website content and implementation of a registry of Sunpy affiliated packages.
 
-
+* Finally it will involve developing a sphinx theme that has the same design as the website which can be used by the main Sunpy documentation.
 
 ---------
 
-'''Software Packages to be used''' 
+=== Software Packages to be used === 
 
-* ''Numpy'' : Since, the project involves working with scientific data. This requires the use of Numpy .
-* ''Matplotlib'' : It will be used for plotting lightcurves as well as is essential when changing a bit of data of maps submodule.      
-* ''Sphinx'' : Sphinx is a tool that allows us to create as many restructured documents as we want and then it merges them together into a single website or a book.It uses HTML, LaTeX as its output format. I do have a good knowledge of HTML,LaTeX and have started using Sphinx as well.    
+* '''Numpy''' : Since, the project involves working with scientific data. This requires the use of Numpy.
+* '''Matplotlib''' : It will be used for plotting lightcurves as well as is essential when changing a bit of data of maps submodule.      
+* '''Sphinx''' : Sphinx is a tool that allows us to create as many restructured documents as we want and then it merges them together into a single website or a book.It uses HTML, LaTeX as its output format. I do have a good knowledge of HTML,LaTeX and have started using Sphinx as well.    
+   
 
-         
-
-
- 
-
-'''How will I complete the Project'''
-
-I started knowing about Sunpy about a month ago. I remember my first interaction with my mentors began when I opened an issue regarding some installation problems. After that I got pretty  much active on IRC asking out mentors about SunPy. I am pretty familiar with the software now. My main task is to look into all the
-          things I could do with Jupyter Notebooks(as I don’t know much about it).
-          On the programming part, I keep looking into Python Docs, Edx courses.
-
-          I will go through the documentation again and again so that I
-          can make it better and better. Since the topic in spotlight is
-          LightCurves so I will try to add to the documentation of LightCurves as
-          much as possible.
-
-          I am a beginner and did go through SunPy documentation lately,
-          so I remember on which topics I faced issues so will try to include them
-          so that new users don't face the issues I faced
-
-          The website's gallery tab is in beta version so I will try to
-          improve the gallery and also if I am able to do major changes to SunPy ,
-          I will try preparing SunPy enhancement proposals(SEP).
 
  
+=== How will I complete the Project ===
+
+I started knowing about Sunpy about a month ago. I remember my first interaction with my mentors began when I opened an issue regarding some installation problems. After that I got pretty much active on IRC asking out mentors about SunPy, sending Pull Requests, clearing out some issues as much as I could. I am quite familiar with the code_base and the software now.
+
+'''My task''' 
+* Since when I started knowing about the Sunpy codebase and started working on the issues - ''package_novice'' and ''package_medium'' ones mostly, I would always go through the documentation and try to understand exactly why the issue was brought up, before going to the coding part. So the documentation part is really crucial for beginners like me to understand such a huge code-work and get a better flavor about the software. Hence, I would devote my time to working on some new features to make the documentation more better. 
+
+* I am a beginner and so I remember on which topics I faced issues.I will thus try to clear those issues by giving more examples and also links to some extra resources which are not present in the current documentation, so that beginners don't have to face those issues again.
+
+* I would improve the gallery in the Sunpy website by adding more examples and on tutorials ''(maps, AIA to Stereo Coordinate Conversion, Sunpy TimeSeries).''
+
+
+* I would also add some links to some of the presentations and video talks done by Sunpy on the website and also in the documentation in appropriate places.
+
+
+* I also saw that there were some modules which were not defined, or the documentation for that part was not added. For example [http://docs.sunpy.org/en/latest/generated/api/sunpy.net.vso.attrs.Time.html  sunpy.net.vso.attrs.Time :collides, pad]. So I would like to work on them and give appropriate documentation for better understanding of the modules.
+
+
+'''Extensions to this project'''
+
+{|
+| ''Improve the content of the SunPy website''  || * Currently, the Sunpy website does not contain much tutorials in the gallery section, especially on maps, roi and some more.
+* Also, I want to create a FAQ (Frequently Asked Questions) section in order to address some common questions from the beginners.
+* I would like to upload some video lectures and presentations previously being produced from the community on the website.
+* I would also add some more content about the instruments used here, and also some links for resources related to various issues. I would also add more about some of the core features of the latest version, so that new users can get a better understanding of the software.
+|-
+|* Implement a registry of SunPy Affiliated packages on the website || * I would also add more about some of the core features of the latest version, so that new users can get a better understanding of the software. 
+|-
+|} 
 ------------
  
 
-'''Benefits to the Community'''
-
-          Since I started my journey of development in SunPy lately I
-          might be able to address more issues that beginners face than someone
-          else. The website of SunPy is still in development state until the
-          completion of my project it would be in a better state than it is at
-          present. Small things that otherwise may not come into notice of
-          developers will be solved as my main aim would be to work on
-          documentation, website etc.
+=== Benefits to the Community ===
+The website of SunPy is still in development state until the completion of my project it would be in a better state than it is at present. Small things that otherwise may not come into notice of developers will be solved as my main aim would be to work on documentation, website etc.
 -------------
 
-'''Hackathons and Open Source experience'''
 
-* '''Go-Hack Idea 2016''': I participated in Go-Hack Idea in 2016 where I proposed an idea on smart home security systems along with some small implementations using Adruino, Raspberry Pi. [https://go-hack.hackerearth.com/sprints/go-hack-1/dashboard/RedHats/idea/ My Idea]
-
-* '''Contributing to Organisations like The Algorithms''': I had been contributing to some open source organisations and repositories for the past two years. 
-Some of them include:
-** [https://github.com/codeIIEST/Algorithms CODEIIEST]  - [https://github.com/codeIIEST/Algorithms/graphs/contributors My Contribution to this repository]
-** [https://github.com/TheAlgorithms/Python The Algorithms] - [https://github.com/TheAlgorithms/Python/graphs/contributors My Contribution to this repository]
-** [https://github.com/MrBlaise/learnpython Python Algorithms] - [https://github.com/MrBlaise/learnpython/graphs/contributors My Contribution to this repository]
-** [https://github.com/geekcomputers/Python GeekComputers] - [https://github.com/geekcomputers/Python/commits?author=prateekiiest My Contribution to this repository] 
-       
       
-* '''My Contribution to Sunpy so far'''
+=== My Contribution to Sunpy so far ===
 {|
 | '''Pull Requests Opened'''   ||  '''Corresponding Issues'''
 |-
@@ -159,7 +150,7 @@ Some of them include:
 | 4 May - 29 May (Community Bonding Period)    ||  I will dedicate this time to knowing more about the project, the project code base, seeking answers about in which way -(bug fixes, tutorials, Installation Guides) and what themes my mentors want me to improve the website and the documentation. I would also want to work on which portions in the documentation, new contributors may face any issue and accordingly update that in the documentation.
     
 |-
-| 30 May - 24 June(Work Period)   ||  
+| 30 May - 24 June(Work Period)   ||  I will clear some of the issues regarding the documentation during this period.  I would also work on improving the gallery for the website, adding more examples and tutorial.
 |-
 |}
 
@@ -173,6 +164,22 @@ Some of them include:
 * I have not participated in GSoc before and I am not applying to any other organization .
 
 -----------------
+
+=== Experience So Far ===
+
+'''Hackathons and Open Source experience'''
+
+* '''Go-Hack Idea 2016''': I participated in Go-Hack Idea in 2016 where I proposed an idea on smart home security systems along with some small implementations using Adruino, Raspberry Pi. [https://go-hack.hackerearth.com/sprints/go-hack-1/dashboard/RedHats/idea/ My Idea]
+
+* '''Contributing to Organisations like The Algorithms''': I had been contributing to some open source organisations and repositories for the past two years. 
+Some of them include:
+** [https://github.com/codeIIEST/Algorithms CODEIIEST]  - [https://github.com/codeIIEST/Algorithms/graphs/contributors My Contribution to this repository]
+** [https://github.com/TheAlgorithms/Python The Algorithms] - [https://github.com/TheAlgorithms/Python/graphs/contributors My Contribution to this repository]
+** [https://github.com/MrBlaise/learnpython Python Algorithms] - [https://github.com/MrBlaise/learnpython/graphs/contributors My Contribution to this repository]
+** [https://github.com/geekcomputers/Python GeekComputers] - [https://github.com/geekcomputers/Python/commits?author=prateekiiest My Contribution to this repository] 
+       
+--------------
+
 
 === About Me ===
 
