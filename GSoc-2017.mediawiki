@@ -1,7 +1,7 @@
 == Organization: SunPy in OpenAstronomy ==
 
 
-== SunPy Docs, Website Upgrades ==
+== SunPy Website Improvements ==
 
 
 
