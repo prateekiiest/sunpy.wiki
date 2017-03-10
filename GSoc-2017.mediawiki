@@ -79,7 +79,7 @@
  
 === Completing the Project ===
 
-I started knowing about Sunpy about a month ago. I remember my first interaction with my mentors began when I opened an issue regarding some installation problems. After that I got pretty much active on IRC asking out mentors about SunPy, sending Pull Requests, clearing out some issues as much as I could. I am quite familiar with the code_base and the software now.
+I started contributing to Sunpy about a month ago. I remember my first interaction with my mentors began when I opened an issue regarding some installation problems. After that I got pretty much active on IRC asking out mentors about SunPy, sending Pull Requests, clearing out some issues as much as I could. I am quite familiar with the code_base and the software now.
 
 '''My task''' 
 * Since when I started knowing about the Sunpy codebase and started working on the issues - ''package_novice'' and ''package_medium'' ones mostly, I would always go through the documentation and try to understand exactly why the issue was brought up, before going to the coding part. So the documentation part is really crucial for beginners like me to understand such a huge code-work and get a better flavor about the software. Hence, I would devote my time to working on some new features to make the documentation more better. 
