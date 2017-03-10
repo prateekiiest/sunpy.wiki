@@ -25,7 +25,7 @@
 
 ----
 
-'''University and Education'''
+'''University Information'''
 
 *     University: ''Indian Institute of Engineering Science and Technology, Shibpur''
 
@@ -37,15 +37,12 @@
 
 ----
 
-'''Programming Experience'''
+'''Experience In Programming'''
 
-* ''Intermediate in  C language.''
 
 *  ''Intermediate knowledge of Python for Data Science and Statistical Analysis.''
 
 *  ''I am currently working on a Project to create a high altitude experimental probe which would gather data about    the atmosphere at a height of 50 km and also send live feed data about the horizon and the earth from that   height.The Project is currently being funded by University of Boston.   [https://iiestastrophel.wordpress.com/project-horizon/  Project Horizon]''
-
-
 
 
 *   ''I am comfortable in doing programs in Python. I did two major projects on Machine Learning in Python which majorly  uses statistical analysis (pandas, numpy) and the use of Jupyter Notebook. These were  project works for Udacity Machine Learning Nanodegree:''
@@ -57,40 +54,33 @@
 *   ''An active coder on [https://www.hackerrank.com/prateekkol2103 Hackerrank] and [https://www.hackerearth.com/@prateekkol21/ HackerEarth].
 ----
 
+
 '''Proposal Abstract'''
 
 *  ''I intend to take up the SunPy Gallery, Docs, Website upgrades idea. This would involve some research on the SunPy existing tutorials i.e. Lightcurve tutorial, SunPy overview and SunPy 0.6 Release Preview (which support Jupyter )as well as on the existing map and Lightcurves  submodules, data clipping, masking, map cubing etc.''
 
-*   ''Also it would involve improving the SunPy documentation making it more interactive for new users. Inserting more information on these      Plotting in SunPy, Time in SunPy,Region of interest, Customizing SunPy)
-would be my aim.''
+*   ''Also it would involve improving the SunPy documentation making it more interactive for new users. Inserting more information on these.''
 
 *  The work on the website of SunPy involves writing blogs improving documentation.
 
-*  For plotting I would use Matplotlib.
-
-*  I did checkout the [SEP\_007](https://github.com/hemantkhatri27/sunpy-SEP) so I am pretty familiar with what.
-has been done till now on SunPy.[SEP\_007](https://github.com/sunpy/sunpy-SEP) The proposal makes an API change, which will move LightCurve to follow the API of the Map submodule.
 
 
 ---------
 
-'''Software Packages  to be used''' 
+'''Software Packages to be used''' 
 
 * ''Numpy'' : Since, the project involves working with scientific data. This requires the use of Numpy .
 * ''Matplotlib'' : It will be used for plotting lightcurves as well as is essential when changing a bit of data of maps submodule.      
 * ''Sphinx'' : Sphinx is a tool that allows us to create as many restructured documents as we want and then it merges them together into a single website or a book.It uses HTML, LaTeX as its output format. I do have a good knowledge of HTML,LaTeX and have started using Sphinx as well.    
 
-* Since Scipy,Astropy are dependencies of SunPy, I might need them while working on the project.
-          
+         
 
 
  
 
 '''How will I complete the Project'''
 
-          I started  looking into SunPy about 2-3 weeks back. I was
-          pretty active on IRC asking out mentors about SunPy. I am pretty
-          familiar with the software now. My main task is to look into all the
+I started knowing about Sunpy about a month ago. I remember my first interaction with my mentors began when I opened an issue regarding some installation problems. After that I got pretty  much active on IRC asking out mentors about SunPy. I am pretty familiar with the software now. My main task is to look into all the
           things I could do with Jupyter Notebooks(as I don’t know much about it).
           On the programming part, I keep looking into Python Docs, Edx courses.
 
@@ -161,7 +151,7 @@ Some of them include:
   
 ---------------------
 
-=== TIMELINE ===
+=== Work Schedule ===
       
 {|
 |  '''Time Period'''    ||             '''                My Work'''    
@@ -175,35 +165,38 @@ Some of them include:
 
 
        
-10.    **Commitments**
+=== Commitments for GSoc === 
 
-I have my end Semester exams from 15 April – 8 May so I won’t be able to
-devote most of the time to the project. Still I would try my best to take out 2-3 hours a
-day for the project.
+* I  would be working around 6-8 hours a day making it around 40-45 hours per week.
+* My end semester exams will be from 27 April - 3 May. So I will not be able to devote much time during this period. Still I would try my best and devote some portion of the time to conduct my work.
+* I would do my utmost to complete my pending work within time.  
+* I have not participated in GSoc before and I am not applying to any other organization .
 
-Also due to a family function in mid-June I might take 2 days off.
-Rest I have no other summer plans so would be working around 6-7 hours a
-day making it around 35-40 hours a week. I have 24\*7 access to
-high-speed  internet. I have not participated in GSoC before and I am
-not applying to any other organization .
+-----------------
 
-11.   **About  Me**
+=== About Me ===
 
-I am a first-year Undergrad at The LNM Institute of Information
-Technology, Jaipur, India.
+* '''Education''' : ''I am a second year undergraduate at Indian Institute of Engineering Science and Technology, Shibpur, India and I am pursuing my majors in Computer Science and Engineering.''
 
-My interests are Data science, Problem solving. I also took a course in
-Discrete Mathematical Structures, Shell Programming . My open Source
-journey began from November 2015 when I participated in Google Code-In.
-Though I didn’t contribute much but I learned the basics of open source
-i.e. Git, IRC etc. Other than Python I am pretty good at C
-programming and also used it recently for my research project about
-which I had mentioned earlier in this document. On the non-technical
-side, I am a Badminton Player. 
+* '''Interests''' : ''My interests are in Machine Learning, Algorithms and Statistical Data Analysis.''
 
-12.   **Eligibility**
+* '''Courses Taken''' : ''I took a course on 'Python for Research' quite recently and also a course on Ruby''
 
-Yes, I am eligible to receive payments from Google. To contact feel free to drop me a mail
-on [hemant.skhatri@gmail.com](mailto:hemant.skhatri@gmail.com) .
+* '''Projects''' : 
+** ''[https://github.com/prateekiiest/titanic_survival_exploration Titanic Survival Exploration]''  
+** ''[https://github.com/prateekiiest/boston_housing Boston Housing]''
+** ''Image Processing Minesweeper Robot using Arduino.''
+** ''Obstacle Avoider Robot using Arduino and Raspberry Pi.''
+** ''Other Projects on [https://www.linkedin.com/in/prateek-chanda-iiest/ My LinkedIn Profile]
+* '''Volunteering Opportunities''' : 
+** ''I am currently volunteering for Code.org.''
+** ''I also volunteered at TEDxIIEST in 2016.''
+** ''In the coming months of August - September I would like to organize a Google CS First club at my school.
 
+* '''Non-Technical Interests'''
 
+** ''I love painting. I was awarded the [http://www.vobium.com/view/courses/1-14764-883/bachelor-degree-in-fine-art-chitra-visharad-i-ii-bachelors-degree-by-sanskruti-school-of-fine-art Chitravisharad ] Award for painting (A degree in arts).''
+
+** ''I also love swimming. I had won some accolades for representing my school in state and national level swimming competitions.''
+ 
+-------------------------------
