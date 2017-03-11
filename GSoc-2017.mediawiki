@@ -143,6 +143,12 @@ The website of SunPy is still in development state until the completion of my pr
 |* [https://github.com/sunpy/sunpy/issues/2031 AttributeError for BufferedIOBase while running python setup.py build_docs -o : #2031]
 |-
 |}
+
+------------
+
+=== My Design for the Sunpy Website till now ===
+
+
   
 ---------------------
 
