@@ -54,7 +54,15 @@
 **  [https://github.com/prateekiiest/titanic_survival_exploration Titanic Survival Exploration]
 **  [https://github.com/prateekiiest/boston_housing Boston Housing]
                
+'''Experience in Website Development'''
 
+
+*   I took a course on Front-End Web Development from Udacity and I learnt about the basics of CSS, JavaScript, HTML. I did some projects corresponding to Web Development:
+
+** [https://github.com/prateekiiest/BuildaPortfolioSite BuildaPortfolioSite]
+** [https://github.com/prateekiiest/popular-movies-stage-1 popular-movies-stage-1]
+** [https://github.com/prateekiiest/Animal-Trading-Cards Animal-Trading-Cards]
+** [https://github.com/prateekiiest/Project-Mockup-to-Article Project-Mockup-to-Article]
 ----
 
 
@@ -148,6 +156,7 @@ The website of SunPy is still in development state until the completion of my pr
 
 === My Design for the Sunpy Website till now ===
 
+* [https://github.com/prateekiiest/sunpy_myrepo/blob/master/Screenshot%202017-03-11%2015.55.42.png  Website Cover Page Design]
 
   
 ---------------------
@@ -207,7 +216,7 @@ Some of them include:
 ** ''Other Projects on [https://www.linkedin.com/in/prateek-chanda-iiest/ My LinkedIn Profile]
 * '''Volunteering Opportunities''' : 
 ** ''I am currently volunteering for Code.org.''
-** ''I also volunteered at TEDxIIEST in 2016.''
+** ''I also volunteered at '''TEDxIIEST''' in 2016.''
 ** ''In the coming months of August - September I would like to organize a Google CS First club at my school.
 
 * '''Non-Technical Interests'''
