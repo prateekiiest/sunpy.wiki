@@ -63,10 +63,26 @@
 ** [https://github.com/prateekiiest/popular-movies-stage-1 popular-movies-stage-1]
 ** [https://github.com/prateekiiest/Animal-Trading-Cards Animal-Trading-Cards]
 ** [https://github.com/prateekiiest/Project-Mockup-to-Article Project-Mockup-to-Article]
+
 ----
 
 
-=== Proposal Abstract ===
+=== Hackathons and Open Source experience ===
+
+* '''Go-Hack Idea 2016''': I participated in Go-Hack Idea in 2016 where I proposed an idea on smart home security systems along with some small implementations using Adruino, Raspberry Pi. [https://go-hack.hackerearth.com/sprints/go-hack-1/dashboard/RedHats/idea/ My Idea]
+
+* '''Contributing to Organisations like The Algorithms''': I had been contributing to some open source organisations and repositories for the past two years. 
+Some of them include:
+** [https://github.com/codeIIEST/Algorithms CODEIIEST]  - [https://github.com/codeIIEST/Algorithms/graphs/contributors My Contribution to this repository]
+** [https://github.com/TheAlgorithms/Python The Algorithms] - [https://github.com/TheAlgorithms/Python/graphs/contributors My Contribution to this repository]
+** [https://github.com/MrBlaise/learnpython Python Algorithms] - [https://github.com/MrBlaise/learnpython/graphs/contributors My Contribution to this repository]
+** [https://github.com/geekcomputers/Python GeekComputers] - [https://github.com/geekcomputers/Python/commits?author=prateekiiest My Contribution to this repository] 
+       
+--------------
+
+
+=== Project Proposal Abstract ===
+'''Project''': ''Improvements to the Sunpy Website and Documentation with a new look and new features''
 
 *  I intend to take up the Sunpy Website Improvement idea. This would include designing a new look for both the website and the documentation implementing this as a general website theme and as a sphinx theme for the documentation.
 
@@ -184,20 +200,6 @@ The website of SunPy is still in development state until the completion of my pr
 
 -----------------
 
-=== Experience So Far ===
-
-'''Hackathons and Open Source experience'''
-
-* '''Go-Hack Idea 2016''': I participated in Go-Hack Idea in 2016 where I proposed an idea on smart home security systems along with some small implementations using Adruino, Raspberry Pi. [https://go-hack.hackerearth.com/sprints/go-hack-1/dashboard/RedHats/idea/ My Idea]
-
-* '''Contributing to Organisations like The Algorithms''': I had been contributing to some open source organisations and repositories for the past two years. 
-Some of them include:
-** [https://github.com/codeIIEST/Algorithms CODEIIEST]  - [https://github.com/codeIIEST/Algorithms/graphs/contributors My Contribution to this repository]
-** [https://github.com/TheAlgorithms/Python The Algorithms] - [https://github.com/TheAlgorithms/Python/graphs/contributors My Contribution to this repository]
-** [https://github.com/MrBlaise/learnpython Python Algorithms] - [https://github.com/MrBlaise/learnpython/graphs/contributors My Contribution to this repository]
-** [https://github.com/geekcomputers/Python GeekComputers] - [https://github.com/geekcomputers/Python/commits?author=prateekiiest My Contribution to this repository] 
-       
---------------
 
 
 === About Me ===
