@@ -1,4 +1,4 @@
-== Organization: SunPy in OpenAstronomy ==
+= Organization: SunPy in OpenAstronomy =
 
 
 == SunPy Website Improvements ==
@@ -11,7 +11,7 @@
 
 
 
-=== Student Information ===
+== Student Information ==
 
 * Name: Prateek Chanda
 
@@ -27,7 +27,7 @@
 
 ----
 
-=== University Information ===
+== University Information ==
 
 *     University: Indian Institute of Engineering Science and Technology, Shibpur
 
@@ -39,7 +39,7 @@
 
 ----
 
-=== Experience In Programming ===
+== Experience In Programming ==
 
 
 *  Intermediate knowledge of Python for Data Science and Statistical Analysis.
@@ -67,7 +67,7 @@
 ----
 
 
-=== Hackathons and Open Source experience ===
+== Hackathons and Open Source experience ==
 
 * '''Go-Hack Idea 2016''': I participated in Go-Hack Idea in 2016 where I proposed an idea on smart home security systems along with some small implementations using Adruino, Raspberry Pi. [https://go-hack.hackerearth.com/sprints/go-hack-1/dashboard/RedHats/idea/ My Idea]
 
@@ -81,16 +81,22 @@ Some of them include:
 --------------
 
 
-=== Project Proposal Abstract ===
-'''Project''': ''Improvements to the Sunpy Website and Documentation with a new look and new features''
+== Project Proposal ==
+'''Project''': ''Improvements to the Sunpy Website and Documentation with a new look and new features''.
 
-*  I intend to take up the Sunpy Website Improvement idea. This would include designing a new look for both the website and the documentation implementing this as a general website theme and as a sphinx theme for the documentation.
+'''Mentors''': Stuart Mumford , David-Perez Suarez
 
-*  It would involve improving the SunPy documentation making it more interactive for new users, by adding more information, tutorial examples, presentations and videos on Sunpy.
+=== Abstract ===
 
-* It would  also include the improvement of the website content and implementation of a registry of Sunpy affiliated packages.
+The [http://sunpy.org/ Sunpy Website] and the [http://docs.sunpy.org/en/stable/  Documentation] lack a consistent theme.
+The website also needs improvement in terms of good design and content.
+So it is very much required to design a new look for the website and the documentation and to implement this as a general website theme and as a sphinx theme for the documentation.
 
-* Finally it will involve developing a sphinx theme that has the same design as the website which can be used by the main Sunpy documentation.
+The website currently uses Jekyll, and it is required to shift to a static website  generator like ''Sphinx'', ''Pelican''
+or ''Nikola''.
+
+Once the website gets designed, a sphinx theme will be developed that has the same design as the website. This sphinx theme can then be used by the ''Sunpy Documentation'' and any Sunpy affiliated packages.
+
 
 ---------
 
