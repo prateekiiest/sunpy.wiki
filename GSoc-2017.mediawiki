@@ -59,7 +59,6 @@
 
 *   I took a course on Front-End Web Development from Udacity and I learnt about the basics of CSS, JavaScript, HTML. I did some projects corresponding to Web Development:
 
-** [https://github.com/prateekiiest/BuildaPortfolioSite BuildaPortfolioSite]
 ** [https://github.com/prateekiiest/popular-movies-stage-1 popular-movies-stage-1]
 ** [https://github.com/prateekiiest/Animal-Trading-Cards Animal-Trading-Cards]
 ** [https://github.com/prateekiiest/Project-Mockup-to-Article Project-Mockup-to-Article]
