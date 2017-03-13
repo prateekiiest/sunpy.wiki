@@ -233,7 +233,7 @@ The website of SunPy is still in development state until the completion of my pr
 
 
        
-=== Commitments for GSoc === 
+== Commitments for GSoc == 
 
 * I  would be working around 6-8 hours a day making it around 40-45 hours per week.
 * My end semester exams will be from 27 April - 3 May. So I will not be able to devote much time during this period. Still I would try my best and devote some portion of the time to conduct my work.
@@ -244,7 +244,7 @@ The website of SunPy is still in development state until the completion of my pr
 
 
 
-=== About Me ===
+== About Me ==
 
 * '''Education''' : ''I am a second year undergraduate at Indian Institute of Engineering Science and Technology, Shibpur, India and I am pursuing my majors in Computer Science and Engineering.''
 
