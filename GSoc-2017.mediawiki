@@ -170,7 +170,7 @@ While working on with the code and also for the installation procedures, I had t
 
 * [ https://github.com/prateekiiest/sunpy_myrepo/blob/master/sunweb.gif Sunpy Website Home Page Trial Design]
  
- ''More to be added in this section.'' 
+ 
 ---------------------
 
 
@@ -179,16 +179,65 @@ While working on with the code and also for the installation procedures, I had t
 {|
 |  '''Time Period'''    ||             '''                My Work  Plan'''    
 |-
-| 4 May - 29 May (Community Bonding Period)    ||  I would dedicate this time to knowing more about the project, the project code base, seeking answers about in which way -(bug fixes, tutorials, Installation Guides) and what themes my mentors want me to improve the website and the documentation. I would work on which portions in the documentation, new contributors may face any issue and accordingly update that in the documentation.
-    
+|                                 ||           '''Community Bonding Period'''
 |-
-| 30 May - 24 June(Work Period)   ||  I would clear some of the issues regarding the documentation during this period.  I would also work on improving the gallery for the website, adding more examples and tutorial.
+| 4 May - 29 May     ||* Dedicate this time to knowing more about the project, the project code base and the ''Documentation''.
+* Discuss with my mentors  which particular features they want me to include the website and the documentation. 
+* Locate those portions in the documentation, new contributors may face issue and accordingly update that in the documentation.
+* Discuss with mentors about the final design of the website. 
+* Read the code work of the Sunpy website, and seek answers from mentors how to shift from the current Jekyll one to a Python based static generator like '''Sphinx''. 
 |-
-|                                 ||
+|                                 ||         '''First Part of the Project starts'''
 |-
-|                                ||
+|30 May - 10 June(Work Period)   ||* Open issues regarding the documentation that is needed to improved in the Sunpy Docs.
+** Update Pull request for --
+** --
+**
+
+* Build the website with the finalized design.
+** Implement the design for the ''Home Page'' using CSS, HTML and test it locally.
+** Update Pull Request for the new home page designed.
+** Implement the design for the ''About'' and the ''Blog'' section of the page and test it locally.
+**  Discuss with mentors in which order the blog writings are to be placed under the ''Blog'' section and also what should be the corresponding style of writing under each blog writing.
+** Include the new features like FAQ under a separate page.  
 |-
-|                             ||
+|10 June - 25 June || * Implement a registry of the Sunpy affiliated packages on the website.
+* Clear some of the issues regarding the documentation during this period.
+* Work on improving the gallery for the website, adding more examples and tutorial.
+|-
+|               26 June                                         ||       '''Phase 1 Evaluation Submission starts'''
+|-
+|       26 June - 30 June                   ||* Test and ensure that the website design is correctly implemented. 
+* Finalize Part 1 of the project after reviewing it with mentors.
+
+|-
+|        30 June   ||                      '''Phase 1 Evaluation Submission Ends'''
+|-
+|                                       ||   '''First part of the Project ends.'''
+                                             '''Second part of the Project starts'''
+
+|-
+
+|      31 June - 23 July (Work Period)                      || The website and the documentation does not have a consistent theme.
+* The Sphinx theme is developed having the same design as the website. 
+* Ensure that this theme can be used by the main Sunpy Documentation.
+
+|-
+
+|  24 July                                ||   '''Phase 2 Evaluation starts'''
+|-
+| 25 July - 27 July                    ||* Finalize with the mentors about the design.
+* Cross-check any shortcomings.
+|-
+|  28 July                            ||  '''Phase 2 Evaluation deadline'''
+|-
+| 29 July - August 8                  ||    Any remaining amount of work is done during this period.
+|-
+| August 9 - August 28               || Final week: Students submit their final work product and their final mentor evaluation.
+|-
+|August 29 - September 5             || Mentors submit final student evaluations
+|-
+|September 6                           ||   Final results of Google Summer of Code 2017 announced
 |-
 |}
 
