@@ -83,7 +83,7 @@ Some of them include:
 == Project Proposal ==
 '''Project''': ''Improvements to the Sunpy Website and Documentation with a new look and new features''.
 
-'''Mentors''': Stuart Mumford , David-Perez Suarez
+'''Mentors''': [https://github.com/Cadair Stuart Mumford] , [https://github.com/dpshelio David-Perez Suarez]
 
 === Abstract ===
 
@@ -99,13 +99,33 @@ Once the website gets designed, a sphinx theme will be developed that has the sa
 
 ---------
 
+
+=== Project Goals ===
+
+* Should have a consistent theme for both the Sunpy website and the documentation.
+* Design a new look for both the Sunpy [http://sunpy.org/ website] and the [http://docs.sunpy.org/en/stable/ documentation].
+* Develop the sphinx theme that has the same design as the Sunpy website.
+* The  new sphinx theme will then be used by the Sunpy documentation and any Sunpy affiliated packages.
+
+'''Extensions to the project'''
+
+* The content of the website should improved. It should contain more tutorials, details of the software.
+
+* The current website is based on Jekyll. As an extension to it, it should be shifted to a Python based static generator like Sphinx, Nikola, Pelican.
+
+* It is also required to implement a registry of Sunpy affiliated packages on the website. 
+
+------------
+
 === Software Packages to be used === 
 
+     
+* '''Sphinx''' : Sphinx is a tool that allows us to create as many restructured documents as we want and then it merges them together into a single website or a book. It uses HTML, LaTeX as its output format. 
 * '''Numpy''' : Since, the project involves working with scientific data. This requires the use of Numpy.
-* '''Matplotlib''' : It will be used for plotting maps, lightcurves.      
-* '''Sphinx''' : Sphinx is a tool that allows us to create as many restructured documents as we want and then it merges them together into a single website or a book.It uses HTML, LaTeX as its output format. I do have a good knowledge of HTML,LaTeX and have started using Sphinx as well.    
-   
+* ''''Jekyll''' : Jekyll is a tool to transform any plain text into static websites and blogs. The current Sunpy website uses Jekyll. 
+* '''Graphviz''' : Graphviz is open source graph visualization software. Graph visualization is a way of representing structural information as diagrams of abstract graphs and networks. We need it mainly for designing any structural information as diagrams like here ([http://docs.sunpy.org/en/latest/code_ref/roi.html Class Inheritance Diagram]).
 
+--------------
 
  
 === Completing the Project ===
