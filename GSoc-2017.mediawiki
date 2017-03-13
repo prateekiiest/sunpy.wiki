@@ -173,16 +173,7 @@ While working on with the code and also for the installation procedures, I had t
 
 ------------
  
-=== Detailed Design of the Website ===
 
-'''My Design for the Sunpy Website till now'''
-
-* [https://github.com/prateekiiest/sunpy_myrepo/blob/master/Screenshot%202017-03-11%2015.55.42.png  Website Cover Page Design]
-
-* [ https://github.com/prateekiiest/sunpy_myrepo/blob/master/sunweb.gif Sunpy Website Home Page Trial Design]
- 
- 
----------------------
 
 
 === Work Schedule ===
