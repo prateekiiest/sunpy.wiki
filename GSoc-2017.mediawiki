@@ -181,7 +181,7 @@ While working on with the code and also for the installation procedures, I had t
 {|
 |  '''Time Period'''    ||             '''                My Work  Plan'''    
 |-
-|                                 ||           '''Community Bonding Period'''
+|          '''Community Bonding Period'''                       ||           
 |-
 | 4 May - 29 May     ||* Dedicate this time to knowing more about the project, the project code base and the ''Documentation''.
 * Discuss with my mentors  which particular features they want me to include the website and the documentation. 
@@ -189,7 +189,7 @@ While working on with the code and also for the installation procedures, I had t
 * Discuss with mentors about the final design of the website. 
 * Read the code work of the Sunpy website, and clear my doubts from mentors.
 |-
-|                                 ||         '''First Part of the Project starts'''
+|        '''First Part of the Project starts'''                         ||         
 |-
 |30 May - 10 June(Work Period)   ||* Open issues regarding the documentation that is needed to improved in the Sunpy Docs.
 * Build the website with the finalized design.
@@ -210,8 +210,8 @@ While working on with the code and also for the installation procedures, I had t
 |-
 |        30 June   ||                      '''Phase 1 Evaluation Submission Ends'''
 |-
-|                                       ||   '''First part of the Project ends.'''
-'''Second part of the Project starts'''
+|                      '''First part of the Project ends.'''
+'''Second part of the Project starts'''                 ||   
 |-
 |      31 June - 23 July (Work Period)                      || The website and the documentation does not have a consistent theme.
 * The Sphinx theme is developed having the same design as the website. 
@@ -228,12 +228,11 @@ While working on with the code and also for the installation procedures, I had t
 Any remaining amount of work is finished during this period.
 * Any remaining amount of work is done during this period.
 |-
-|                            ||   '''Second phase of project completed.'''
+|       '''Second phase of project completed.'''                     ||   
 |-
-|              || Final week: Students submit their final work product and their final mentor evaluation.
+|   Final week: Students submit their final work product and their final mentor evaluation.           || 
 |-
-|August 9 - August 28  ||* Clean up code.
-* Improve documentation.
+|August 9 - August 28  ||* Improve documentation.
 *Resolve merge conflicts (if any)
 |-
 |August 29 - September 5             || Mentors submit final student evaluations
