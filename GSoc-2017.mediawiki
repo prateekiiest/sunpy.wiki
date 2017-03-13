@@ -86,6 +86,7 @@ Some of them include:
 
 '''Mentors''': [https://github.com/Cadair Stuart Mumford] , [https://github.com/dpshelio David-Perez Suarez]
 
+
 === Abstract ===
 
 The [http://sunpy.org/ Sunpy Website] is the main gateway through which users get to know about the software , its versions, installation procedures, its features and many more. So for any big software, it is really essential so that users have easy access to all the resources - ''(guides and how to use the software package)''. Hence it is important to improve the content of the website.
@@ -107,8 +108,6 @@ The [http://docs.sunpy.org/en/stable/ Sunpy Documentation] needs more improvemen
 '''Extensions to the project'''
 
 * The content of the website should improved. It should contain more tutorials, details of the software.
-
-* The current website is based on Jekyll. As an extension to it, it should be shifted to a Python based static generator like Sphinx, Nikola, Pelican.
 
 * It is also required to implement a registry of Sunpy affiliated packages on the website. 
 
@@ -135,7 +134,9 @@ While working on with the code and also for the installation procedures, I had t
 |-
 |}
 
-'''My task''' 
+
+
+'''First part of the project''' 
 * Since when I started knowing about the Sunpy codebase and started working on the issues - ''package_novice'' and ''package_medium'' ones mostly, I would always go through the documentation and try to understand exactly why the issue was brought up, before going to the coding part. So the documentation part is really crucial for beginners to understand such a huge code-work and get a better flavor about the software. Hence, I would devote my time to working on some new features to make the documentation more better. 
 
 * I remember some of topics where I faced issues. I will thus try to clear those issues by giving more examples and also links to some extra resources which are not present in the current documentation, so that beginners don't have to face those issues again.
@@ -148,7 +149,7 @@ While working on with the code and also for the installation procedures, I had t
 
 
 
-'''Extensions to this project '''
+'''Extensions to this project I would work on '''
 
 {|
 | ''Improve the content of the SunPy website''  || * As previously explained currently, the Sunpy website does not contain much tutorials in the gallery section, especially on maps, roi and some more.
@@ -156,9 +157,19 @@ While working on with the code and also for the installation procedures, I had t
 * I would like to upload some video lectures and presentations previously being produced from the community on the website.
 * I would also add some more content about the instruments used here, and also some links for resources related to various issues. I would also add more about some of the core features of the latest version, so that new users can get a better understanding of the software.
 |-
-| Implement a registry of SunPy Affiliated packages on the website || * I would also add more about some of the core features of the latest version, so that new users can get a better understanding of the software. 
+| Implement a registry of SunPy Affiliated packages on the website || *Add more about some of the core features of the latest version, so that new users can get a better understanding of the software.
+* Create a registry of Sunpy dependencies and the affiliated packages on the website in a prescribed format under a separate section. 
 |-
+
 |} 
+
+
+
+'''Second part of the project'''
+
+* A sphinx theme is developed having the same design as the website.
+* This sphinx theme is then used by the current Sunpy Documentation and any other packages.
+
 
 ------------
  
@@ -185,15 +196,11 @@ While working on with the code and also for the installation procedures, I had t
 * Discuss with my mentors  which particular features they want me to include the website and the documentation. 
 * Locate those portions in the documentation, new contributors may face issue and accordingly update that in the documentation.
 * Discuss with mentors about the final design of the website. 
-* Read the code work of the Sunpy website, and seek answers from mentors how to shift from the current Jekyll one to a Python based static generator like '''Sphinx''. 
+* Read the code work of the Sunpy website, and clear my doubts from mentors.
 |-
 |                                 ||         '''First Part of the Project starts'''
 |-
 |30 May - 10 June(Work Period)   ||* Open issues regarding the documentation that is needed to improved in the Sunpy Docs.
-** Update Pull request for --
-** --
-**
-
 * Build the website with the finalized design.
 ** Implement the design for the ''Home Page'' using CSS, HTML and test it locally.
 ** Update Pull Request for the new home page designed.
@@ -209,31 +216,34 @@ While working on with the code and also for the installation procedures, I had t
 |-
 |       26 June - 30 June                   ||* Test and ensure that the website design is correctly implemented. 
 * Finalize Part 1 of the project after reviewing it with mentors.
-
 |-
 |        30 June   ||                      '''Phase 1 Evaluation Submission Ends'''
 |-
 |                                       ||   '''First part of the Project ends.'''
-                                             '''Second part of the Project starts'''
-
+'''Second part of the Project starts'''
 |-
-
 |      31 June - 23 July (Work Period)                      || The website and the documentation does not have a consistent theme.
 * The Sphinx theme is developed having the same design as the website. 
 * Ensure that this theme can be used by the main Sunpy Documentation.
-
 |-
-
 |  24 July                                ||   '''Phase 2 Evaluation starts'''
 |-
-| 25 July - 27 July                    ||* Finalize with the mentors about the design.
-* Cross-check any shortcomings.
+| 25 July - 27 July                    ||* Finalize with the mentors about the design of the sphinx theme.
+* Cross-check for any shortcomings.
 |-
 |  28 July                            ||  '''Phase 2 Evaluation deadline'''
 |-
-| 29 July - August 8                  ||    Any remaining amount of work is done during this period.
+| 29 July - August 8                  ||* '''Buffer Period'''
+Any remaining amount of work is finished during this period.
+* Any remaining amount of work is done during this period.
 |-
-| August 9 - August 28               || Final week: Students submit their final work product and their final mentor evaluation.
+|                            ||   '''Second phase of project completed.'''
+|-
+|              || Final week: Students submit their final work product and their final mentor evaluation.
+|-
+|August 9 - August 28  ||* Clean up code.
+* Improve documentation.
+*Resolve merge conflicts (if any)
 |-
 |August 29 - September 5             || Mentors submit final student evaluations
 |-
@@ -248,6 +258,8 @@ While working on with the code and also for the installation procedures, I had t
 
 === Benefits to the Community ===
 The website of SunPy is still in development state until the completion of my project it would be in a better state than it is at present. Small things that otherwise may not come into notice of developers will be solved as my main aim would be to work on documentation, website etc.
+
+
 
 -------------
 
@@ -281,7 +293,16 @@ The website of SunPy is still in development state until the completion of my pr
 ------------
 
 
+=== My Design for the Website ===
+I have already started with the design. I am also preparing a slide for presenting it.
+My work for the site so far:
+* [https://github.com/prateekiiest/sunpy_myrepo/blob/master/home.jpg Sunpy Home 1]
+* [https://github.com/prateekiiest/sunpy_myrepo/blob/master/sunweb.gif Sunpy Page Home 2] 
+* [https://github.com/prateekiiest/sunpy_myrepo/blob/master/About%20Page.jpg  About Section]
+* [https://github.com/prateekiiest/sunpy_myrepo/blob/master/blogsun.jpg Blog Section]
+* [https://github.com/prateekiiest/sunpy_myrepo/blob/master/contribute%20sun.jpg Contribute Section]
 
+-----------
 
 
 === Software Packages to be used === 
@@ -292,21 +313,41 @@ The website of SunPy is still in development state until the completion of my pr
 * ''''Jekyll''' : Jekyll is a tool to transform any plain text into static websites and blogs. The current Sunpy website uses Jekyll. 
 * '''Graphviz''' : Graphviz is open source graph visualization software. Graph visualization is a way of representing structural information as diagrams of abstract graphs and networks. We need it mainly for designing any structural information as diagrams like here ([http://docs.sunpy.org/en/latest/code_ref/roi.html Class Inheritance Diagram]).
 
+
+
+--------------
+
+   
+
+
+== GSoC ==
+
+=== Have you participated previously in GSoC? When? With which project? ===
+
+I have not participated in GSoC before. This is the first time that I would be participating in GSoC.
+
+Are you also applying to other projects?
+
+No. This is the only project and SunPy is the only organization that I have applied for.
+
+-----------
+=== Commitment ===
+
+* I don’t have any other internships or work ( I don’t plan on having any ) for the summer. I don’t have any plans to go on vacation either.
+
+* My classes for the new semester will begin around October 5th, but I would still be able to give sufficient time for the project as academic load is very less during the initial few weeks of the semester. I will be able to spare 35-40 hours for the project per week easily.
+
+* Also, because my summer vacation starts on May 7, I will start working on the project early so that I can try to complete the project well before the deadline ( around 2-3 weeks before the deadline ). This will also ensure that any extra unforeseen and time consuming challenges will be taken care of ( there are also buffer periods to handle this ).
+
+* Also SunPy is the only organization and this project is the only project that I have applied for.
 --------------
 
 
+== Eligibility ==
 
-       
-== Commitments for GSoc == 
+Yes, I am eligible to receive payments from Google. For any queries, clarifications or further explanations, feel free to contact me at prateekkol21@gmail.com .
 
-* I  would be working around 6-8 hours a day making it around 40-45 hours per week.
-* My end semester exams will be from 27 April - 3 May. So I will not be able to devote much time during this period. Still I would try my best and devote some portion of the time to conduct my work.
-* I would do my utmost to complete my pending work within time.  
-* I have not participated in GSoc before and I am not applying to any other organization .
-
------------------
-
-
+-------------------
 
 == About Me ==
 
