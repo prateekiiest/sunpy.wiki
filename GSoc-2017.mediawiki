@@ -357,10 +357,4 @@ Yes, I am eligible to receive payments from Google. For any queries, clarificati
 ** ''I am currently volunteering for Code.org.''
 ** ''I also volunteered at '''TEDxIIEST''' in 2016.''
 ** ''In the coming months of August - September I would like to organize a Google CS First club at my school.
-
-* '''Non-Technical Interests'''
-
-** ''Love painting. I was awarded the [http://www.vobium.com/view/courses/1-14764-883/bachelor-degree-in-fine-art-chitra-visharad-i-ii-bachelors-degree-by-sanskruti-school-of-fine-art Chitravisharad ] Award for painting (degree in arts).''
-
-** ''Love swimming. I had won some accolades for representing my school in state and national level swimming competitions.''
 -------------------------------
