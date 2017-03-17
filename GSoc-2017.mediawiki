@@ -30,6 +30,7 @@
 
 == University Information ==
 
+
 *     University: Indian Institute of Engineering Science and Technology, Shibpur
 
 *        Major: Computer Science and Engineering
@@ -45,8 +46,6 @@
 
 *  I am currently working on a Project to create a high altitude experimental probe which would gather data about    the atmosphere at a height of 50 km and also send live feed data about the horizon and the earth from that   height.The Project is currently being funded by University of Boston.   [https://iiestastrophel.wordpress.com/project-horizon/  Project Horizon]
 
-*   Intermediate knowledge about CSS, PHP.
-
 *  Intermediate knowledge of Python for Data Science and Statistical Analysis.
 
 *   I have contributed to some projects on Algorithms. Hence I am comfortable in working with Git and using Github.
@@ -55,11 +54,12 @@
 *   I am comfortable in doing programs in Python. I did two major projects on Machine Learning in Python which majorly  uses statistical analysis (pandas, numpy) and the use of Jupyter Notebook. These were  project works for Udacity Machine Learning Nanodegree:
 **  [https://github.com/prateekiiest/titanic_survival_exploration Titanic Survival Exploration]
 **  [https://github.com/prateekiiest/boston_housing Boston Housing]
-               
+
 '''Experience in Website Development'''
 
-
+*   Intermediate knowledge about CSS, PHP.
 *   I took a course on Front-End Web Development from Udacity and I learnt about the basics of CSS, JavaScript, HTML. I did some projects corresponding to Web Development:
+
 
 ** [https://github.com/prateekiiest/popular-movies-stage-1 popular-movies-stage-1]
 ** [https://github.com/prateekiiest/Animal-Trading-Cards Animal-Trading-Cards]
@@ -70,7 +70,7 @@
 
 == Hackathons and Open Source experience ==
 
-* '''Go-Hack Idea 2016''': I participated in Go-Hack Idea in 2016 where I proposed an idea on smart home security systems along with some small implementations using Adruino, Raspberry Pi. [https://go-hack.hackerearth.com/sprints/go-hack-1/dashboard/RedHats/idea/ My Idea]
+* '''Go-Hack Idea 2016''': I participated in Go-Hack Idea in 2016 where I proposed an idea on smart home security systems along with some small implementations using Adruino, Raspberry Pi. 
 
 * '''Contributing to Organisations like The Algorithms''': I had been contributing to some open source organisations and repositories for the past two years. 
 Some of them include:
@@ -78,8 +78,11 @@ Some of them include:
 ** [https://github.com/TheAlgorithms/Python The Algorithms] - [https://github.com/TheAlgorithms/Python/graphs/contributors My Contribution to this repository]
 ** [https://github.com/MrBlaise/learnpython Python Algorithms] - [https://github.com/MrBlaise/learnpython/graphs/contributors My Contribution to this repository]
 ** [https://github.com/geekcomputers/Python GeekComputers] - [https://github.com/geekcomputers/Python/commits?author=prateekiiest My Contribution to this repository] 
-       
 --------------
+
+
+---------------
+
 
 
 == Project Proposal ==
@@ -178,7 +181,9 @@ While working on with the code and also for the installation procedures, I had t
 
 
 === Work Schedule ===
-      
+
+
+    
 {|
 |  '''Time Period'''    ||             '''                My Work  Plan'''    
 |-
@@ -241,7 +246,6 @@ Any remaining amount of work is finished during this period.
 |September 6                           ||   Final results of Google Summer of Code 2017 announced
 |-
 |}
-
 ------------
 
 
@@ -249,13 +253,8 @@ Any remaining amount of work is finished during this period.
 
 === Benefits to the Community ===
 The website of SunPy is still in development state until the completion of my project it would be in a better state than it is at present. Small things that otherwise may not come into notice of developers will be solved as my main aim would be to work on documentation, website etc.
-
-
-
 -------------
-
-
-      
+     
 === My Contribution to Sunpy so far ===
 {|
 | '''Pull Requests Opened'''   ||  '''Corresponding Issues'''
@@ -364,5 +363,4 @@ Yes, I am eligible to receive payments from Google. For any queries, clarificati
 ** ''Love painting. I was awarded the [http://www.vobium.com/view/courses/1-14764-883/bachelor-degree-in-fine-art-chitra-visharad-i-ii-bachelors-degree-by-sanskruti-school-of-fine-art Chitravisharad ] Award for painting (degree in arts).''
 
 ** ''Love swimming. I had won some accolades for representing my school in state and national level swimming competitions.''
- 
 -------------------------------
