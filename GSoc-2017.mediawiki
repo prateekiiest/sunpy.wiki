@@ -43,11 +43,12 @@
 == Experience In Programming ==
 
 
-*  Intermediate knowledge of Python for Data Science and Statistical Analysis.
-
 *  I am currently working on a Project to create a high altitude experimental probe which would gather data about    the atmosphere at a height of 50 km and also send live feed data about the horizon and the earth from that   height.The Project is currently being funded by University of Boston.   [https://iiestastrophel.wordpress.com/project-horizon/  Project Horizon]
 
 *   Intermediate knowledge about CSS, PHP.
+
+*  Intermediate knowledge of Python for Data Science and Statistical Analysis.
+
 *   I have contributed to some projects on Algorithms. Hence I am comfortable in working with Git and using Github.
 *   An active coder on [https://www.hackerrank.com/prateekkol2103 Hackerrank] and [https://www.hackerearth.com/@prateekkol21/ HackerEarth].
 
