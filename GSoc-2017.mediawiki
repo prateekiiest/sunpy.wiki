@@ -101,34 +101,39 @@ It is also ensured that the theme for the website developed can be used by the c
 
 '''Sunpy Documentation'''
 The [http://docs.sunpy.org/en/stable/ Sunpy Documentation] contains all the relevant information related to the software package. 
-The design for the website is used to create a corresponding Sphinx theme. This theme will then be used for the Sunpy documentation and also for the Sunpy affiliated packages.
+The design for the website is now used to create a corresponding Sphinx theme. This theme will then be used for the Sunpy documentation and also for the Sunpy affiliated packages.
+
+The website and the documentation needs much improvement in terms of design and content.
 
 ---------
 
 
 === Project Goals ===
 
-* Should have a consistent theme for both the Sunpy website and the documentation.
-* Design a new look for both the Sunpy [http://sunpy.org/ website] and the [http://docs.sunpy.org/en/stable/ documentation].
-* Develop the sphinx theme that has the same design as the Sunpy website.
-* The  new sphinx theme will then be used by the Sunpy documentation and any Sunpy affiliated packages.
+* Design  a new look for the website using HTML/CSS which can be used by the current jekyll website and in future any other technologies like Drupal, Medium.
+* Develop a sphinx theme that has the same design as the Sunpy website.
+* The new sphinx theme will then be used by the Sunpy documentation and any Sunpy affiliated packages.
 
 '''Extensions to the project'''
 
-* The content of the website should improved. It should contain more tutorials, details of the software.
+* The content of the website should improved. It should contain more tutorials, details about the software.
 
-* It is also required to implement a registry of Sunpy affiliated packages on the website. 
+* To implement a registry of Sunpy affiliated packages on the website. 
 
 ------------
-
-
  
 === Detailed Description of the Project ===
 
-I started contributing to Sunpy about a month ago. I remember my first interaction with my mentors began when I opened an issue regarding some installation problems. After that I got pretty much active on IRC asking out mentors about SunPy, sending Pull Requests, clearing out some issues as much as I could. I am quite familiar with the code_base and the software now.
+
+The Sunpy Website is in its naive stage. The website is like a gateway to new users and developers who would like to learn about the software, its core features and also use it for their project_works. So I believe the website is a core part of the organisation which plays a vital role in conveying about the software, the organisation's work to the users outside.
+
+It is therefore required to have a new design for the website, create a completely new look for the website with some additional features. 
+
+It is also a necessity to have the same design for the documentation as in the website. The documentation holds all the relevant information and guides pertaining to the software and it currently uses the ''Read the docs'' theme. It would be much better if the documentation is made to have the same theme as that of the website.
 
 
 '''Improvement in the current website and the documentation'''
+
 While working on with the code and also for the installation procedures, I had to consult the documentation and in some cases the website since the documentation is more detailed than the website. So I came up with some shortcomings which I think should be improved.
 
 {|
@@ -142,9 +147,20 @@ While working on with the code and also for the installation procedures, I had t
 |-
 |}
 
+------
+
+;'''Dividing the project into two parts'''
 
 
-'''First part of the project''' 
+: '''First part of the project''' 
+
+''The first part of the project deals with the design of the website and creating the sphinx theme having the same design to be used by the Sunpy documentation and the affiliated packages.''
+
+* The ''design'' of the website is sketched out.   
+ 
+
+
+
 * Since when I started knowing about the Sunpy codebase and started working on the issues - ''package_novice'' and ''package_medium'' ones mostly, I would always go through the documentation and try to understand exactly why the issue was brought up, before going to the coding part. So the documentation part is really crucial for beginners to understand such a huge code-work and get a better flavor about the software. Hence, I would devote my time to working on some new features to make the documentation more better. 
 
 * I remember some of topics where I faced issues. I will thus try to clear those issues by giving more examples and also links to some extra resources which are not present in the current documentation, so that beginners don't have to face those issues again.
@@ -173,7 +189,7 @@ While working on with the code and also for the installation procedures, I had t
 
 
 
-'''Second part of the project'''
+: '''Second part of the project'''
 
 * A sphinx theme is developed having the same design as the website.
 * This sphinx theme is then used by the current Sunpy Documentation and any other packages.
