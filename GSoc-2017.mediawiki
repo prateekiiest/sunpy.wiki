@@ -86,6 +86,7 @@ Some of them include:
 
 
 == Project Proposal ==
+
 '''Project''': ''Improvements to the Sunpy Website and Documentation with a new look and new features''.
 
 '''Mentors''': [https://github.com/Cadair Stuart Mumford] , [https://github.com/dpshelio David-Perez Suarez]
@@ -93,11 +94,14 @@ Some of them include:
 
 === Abstract ===
 
-The [http://sunpy.org/ Sunpy Website] is the main gateway through which users get to know about the software , its versions, installation procedures, its features and many more. So for any big software, it is really essential so that users have easy access to all the resources - ''(guides and how to use the software package)''. Hence it is important to improve the content of the website.
+'''Sunpy Website'''
+The [http://sunpy.org/ Sunpy Website] is the main gateway through which users get to know about the software , its versions, installation procedures, its features and many more. So for any big software, it is really essential for the users have easy access to all the resources - ''(guides and how to use the software package)''. 
+It is therefore required to have a new design for it using HTML/CSS. 
+It is also ensured that the theme for the website developed can be used by the current Jekyll website and also in the future by Drupal, Joomla or Medium.
 
-The current website links to the [http://docs.sunpy.org/en/stable/  Documentation] for installation procedures. But both the website and the documentation lacks a consistent theme. Hence it is really important to have a good design for the website.
-
-The [http://docs.sunpy.org/en/stable/ Sunpy Documentation] needs more improvement in terms of content and design.
+'''Sunpy Documentation'''
+The [http://docs.sunpy.org/en/stable/ Sunpy Documentation] contains all the relevant information related to the software package. 
+The design for the website is used to create a corresponding Sphinx theme. This theme will then be used for the Sunpy documentation and also for the Sunpy affiliated packages.
 
 ---------
 
