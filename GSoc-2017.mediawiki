@@ -195,10 +195,17 @@ While working on with the code and also for the installation procedures, I had t
 Lastly,
 * The sphinx theme is developed having the same design as that of the website.
 * This theme is now used for the Sunpy Documentation and for other affiliated packages for Sunpy.
-
-
 ------------
- 
+
+=== Milestones and Deliverable ===
+
+* Discussed with project mentors which tools or software packages are required for the project.
+* Discussed with mentors about the design of the website and implemented the design.
+* Created the sphinx theme having same design as the website for the documentation.
+* Completed extensions to the project
+** Improved of the website content.
+** Created a registry of Sunpy affiliated packages.
+-------------- 
 
 
 
