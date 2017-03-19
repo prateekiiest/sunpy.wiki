@@ -226,7 +226,7 @@ Lastly,
 |-
 |        '''First Part of the Project starts'''                         ||         
 |-
-|30 May - 25 June(Work Period)   ||* 
+|30 May - 25 June(Work Period)   || 
 * Build the website with the finalized design.
 ** Implement the design for the ''Home Page'' using CSS, HTML and build the page locally.
 ** Update Pull Request for the new home page designed.
@@ -282,9 +282,8 @@ Any remaining amount of work is finished during this period.
 |August 9 - August 28  ||* Improve documentation.
 * Fix some typing errors under documentation.
 * Give documentation to some attributes under API Reference which were not addressed to.
-* Give a more detailed description to Installation Procedures specially for installing Sunpy on top of Anaconda
-related to issues - [https://github.com/sunpy/sunpy/issues/1704 #1704] and [https://github.com/sunpy/sunpy/issues/1618 #1618]
-*Resolve merge conflicts (if any)
+* Give a more detailed description to Installation Procedures specially for installing Sunpy on top of Anaconda related to issues - [https://github.com/sunpy/sunpy/issues/1704 #1704] and [https://github.com/sunpy/sunpy/issues/1618 #1618]
+* Resolve merge conflicts (if any).
 |-
 |August 29 - September 5             || Mentors submit final student evaluations
 |-
@@ -366,15 +365,18 @@ Are you also applying to other projects?
 No. This is the only project and SunPy is the only organization that I have applied for.
 
 -----------
+
 === Commitment ===
 
-* I don’t have any other internships or work ( I don’t plan on having any ) for the summer. I don’t have any plans to go on vacation either.
+* I don’t have any other internships or work for the summer. I don’t have any plans to go on vacation either.
 
 * My classes for the new semester will begin around October 5th, but I would still be able to give sufficient time for the project as academic load is very less during the initial few weeks of the semester. I will be able to spare 35-40 hours for the project per week easily.
 
-* Also, because my summer vacation starts on May 7, I will start working on the project early so that I can try to complete the project well before the deadline ( around 2-3 weeks before the deadline ). This will also ensure that any extra unforeseen and time consuming challenges will be taken care of ( there are also buffer periods to handle this ).
+* Also, because my summer vacation starts on May 7, I will start working on the project early so that I can try to complete the project well before the deadline ( around 2-3 weeks before the deadline ). 
 
-* Also SunPy is the only organization and this project is the only project that I have applied for.
+* I have my semester exams from 22nd of April to 1 May. So I will not be able to contribute much time to the project work during this time. Still I will try to devote 2-3 hours everyday to do my work.
+
+* SunPy is the only organization and this project is the only project that I have applied for.
 --------------
 
 
@@ -402,4 +404,8 @@ Yes, I am eligible to receive payments from Google. For any queries, clarificati
 ** ''I am currently volunteering for Code.org.''
 ** ''I also volunteered at '''TEDxIIEST''' in 2016.''
 ** ''In the coming months of August - September I would like to organize a Google CS First club at my school.
--------------------------------
+
+* '''Interests'''
+** Love Painting.
+** Love playing football and swimming.  
+------------------------------
