@@ -1,0 +1,187 @@
+---------
+= Organization: SunPy in OpenAstronomy =
+
+
+== Sun, Right now! ==
+
+
+
+----------------------
+
+----
+
+
+
+== Student Information ==
+
+* Name: Prateek Chanda
+
+* Time Zone : +05:30 GMT
+
+* IRC Handle: prateekiiest
+
+* Github ID: [https://github.com/prateekiiest prateekiiest]
+
+*     LinkedIn: [https://www.linkedin.com/in/prateek-chanda-iiest/ My LinkedIn Profile]
+*     Mail:  Google Hangout prateekkol21@gmail.com or  prateek.dd2015@cs.iiests.ac.in
+
+
+----
+
+== University Information ==
+
+
+*     University: Indian Institute of Engineering Science and Technology, Shibpur
+
+*        Major: Computer Science and Engineering
+
+*        Current Academic Year : Second Year
+
+*       Graduate Year: 2019
+
+----
+
+== Experience In Programming ==
+
+
+*  I am currently working on a Project to create a high altitude experimental probe which would gather data about    the atmosphere at a height of 50 km and also send live feed data about the horizon and the earth from that   height.The Project is currently being funded by University of Boston.   [https://iiestastrophel.wordpress.com/project-horizon/  Project Horizon]
+
+*  Intermediate knowledge of Python for Data Science and Statistical Analysis.
+
+*   I have contributed to some projects on Algorithms. Hence I am comfortable in working with Git and using Github.
+*   An active coder on [https://www.hackerrank.com/prateekkol2103 Hackerrank] and [https://www.hackerearth.com/@prateekkol21/ HackerEarth].
+
+*   I am comfortable in doing programs in Python. I did two major projects on Machine Learning in Python which majorly  uses statistical analysis (pandas, numpy) and the use of Jupyter Notebook. These were  project works for Udacity Machine Learning Nanodegree:
+**  [https://github.com/prateekiiest/titanic_survival_exploration Titanic Survival Exploration]
+**  [https://github.com/prateekiiest/boston_housing Boston Housing]
+
+* Intermediate knowledge in Flask
+
+'''Experience in Website Development'''
+
+*   Intermediate knowledge about CSS, PHP.
+*   I took a course on Front-End Web Development from Udacity and I learnt about the basics of CSS, JavaScript, HTML. I did some projects corresponding to Web Development:
+
+
+** [https://github.com/prateekiiest/popular-movies-stage-1 popular-movies-stage-1]
+** [https://github.com/prateekiiest/Animal-Trading-Cards Animal-Trading-Cards]
+** [https://github.com/prateekiiest/Project-Mockup-to-Article Project-Mockup-to-Article]
+
+----
+
+
+== Hackathons and Open Source experience ==
+
+* '''Go-Hack Idea 2016''': I participated in Go-Hack Idea in 2016 where I proposed an idea on smart home security systems along with some small implementations using Adruino, Raspberry Pi. 
+
+* '''Contributing to Organisations like The Algorithms''': I had been contributing to some open source organisations and repositories for the past two years. 
+Some of them include:
+** [https://github.com/codeIIEST/Algorithms CODEIIEST]  - [https://github.com/codeIIEST/Algorithms/graphs/contributors My Contribution to this repository]
+** [https://github.com/TheAlgorithms/Python The Algorithms] - [https://github.com/TheAlgorithms/Python/graphs/contributors My Contribution to this repository]
+** [https://github.com/MrBlaise/learnpython Python Algorithms] - [https://github.com/MrBlaise/learnpython/graphs/contributors My Contribution to this repository]
+** [https://github.com/geekcomputers/Python GeekComputers] - [https://github.com/geekcomputers/Python/commits?author=prateekiiest My Contribution to this repository] 
+--------------
+
+
+---------------
+
+== Project Proposal ==
+
+'''Project''': ''Sun, Right Now!''.
+
+'''Mentors''': [https://github.com/Cadair Stuart Mumford] , [https://github.com/dpshelio David-Perez Suarez]
+
+=== Abstract ===
+
+
+
+
+
+
+
+
+
+=== My Contribution to Sunpy so far ===
+{|
+| '''Pull Requests Opened'''   ||  '''Corresponding Issues'''
+|-
+|* [https://github.com/sunpy/sunpy/pull/2010 Update dimensions metadata when resampling a map: ''#2010'']   ||  [https://github.com/sunpy/sunpy/issues/1870 #1870 Update dimensions metadata when resampling a map]
+|-
+|* [https://github.com/sunpy/sunpy/pull/2011 Updated some documentation in the Sunpy/data/test: ''#2011'']   ||   [https://github.com/sunpy/sunpy/issues/732 #732 database tests depend on data/tests dir]
+|-
+|* [https://github.com/sunpy/sunpy/pull/2029 Update time.py Removed extract_time: ''#2029'']   || [https://github.com/sunpy/sunpy/issues/2024 #2024 Remove extract_time function]
+|-
+|* [https://github.com/sunpy/sunpy/pull/2022 Update rescale.py #2022]   || [https://github.com/sunpy/sunpy/issues/2020  #2020 reshape_image_to_4d_superpixel array seems broken]
+|-
+|}
+
+
+
+{| 
+| '''Issues Opened '''
+|-
+|* [https://github.com/sunpy/sunpy/issues/2020  reshape_image_to_4d_superpixel array seems broken : #2020]
+|-
+|* [https://github.com/sunpy/sunpy/issues/2031 AttributeError for BufferedIOBase while running python setup.py build_docs -o : #2031]
+|-
+|}
+
+
+-----------
+
+
+== GSoC ==
+
+=== Have you participated previously in GSoC? When? With which project? ===
+
+I have not participated in GSoC before. This is the first time that I would be participating in GSoC.
+
+Are you also applying to other projects?
+
+No. This is the only project and SunPy is the only organization that I have applied for.
+
+-----------
+
+=== Commitment ===
+
+* I don’t have any other internships or work for the summer. I don’t have any plans to go on vacation either.
+
+* My classes for the new semester will begin around October 5th, but I would still be able to give sufficient time for the project as academic load is very less during the initial few weeks of the semester. I will be able to spare 35-40 hours for the project per week easily.
+
+* Also, because my summer vacation starts on May 7, I will start working on the project early so that I can try to complete the project well before the deadline ( around 2-3 weeks before the deadline ). 
+
+* I have my semester exams from 22nd of April to 1 May. So I will not be able to contribute much time to the project work during this time. Still I will try to devote 2-3 hours everyday to do my work.
+
+* SunPy is the only organization and this project is the only project that I have applied for.
+--------------
+
+
+== Eligibility ==
+
+Yes, I am eligible to receive payments from Google. For any queries, clarifications or further explanations, feel free to contact me at prateekkol21@gmail.com .
+
+-------------------
+
+== About Me ==
+
+* '''Education''' : ''I am a second year undergraduate at Indian Institute of Engineering Science and Technology, Shibpur, India and I am pursuing my majors in Computer Science and Engineering.''
+
+* '''Interests''' : ''My interests are in Machine Learning, Algorithms and Statistical Data Analysis.''
+
+* '''Courses Taken''' : ''I took a course on 'Python for Research' quite recently and also a course on Ruby''
+
+* '''Projects''' : 
+** ''[https://github.com/prateekiiest/titanic_survival_exploration Titanic Survival Exploration]''  
+** ''[https://github.com/prateekiiest/boston_housing Boston Housing]''
+** ''Image Processing Minesweeper Robot using Arduino.''
+** ''Obstacle Avoider Robot using Arduino and Raspberry Pi.''
+** ''Other Projects on [https://www.linkedin.com/in/prateek-chanda-iiest/ My LinkedIn Profile]
+* '''Volunteering Opportunities''' : 
+** ''I am currently volunteering for Code.org.''
+** ''I also volunteered at '''TEDxIIEST''' in 2016.''
+** ''In the coming months of August - September I would like to organize a Google CS First club at my school.
+
+* '''Interests'''
+** Love Painting.
+** Love playing football and swimming.  
+------------------------------
