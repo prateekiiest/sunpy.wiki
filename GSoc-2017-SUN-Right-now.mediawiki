@@ -95,20 +95,24 @@ Some of them include:
 
 In this project it is required to visualize real time and past images of the Sun on a website. This is done by combining the different modules or libraries under Sunpy with a flask or similar application. 
 
+Users can get recent images of the Sun, download them and get to know the details of the image.
+
+They would also get to download past images of the Sun by querying the database (where the real time data has been saved and contains the metadata of the images).
 
 
 === Deliverable ===
 
-* missing data sources like DISCOVR are added - [https://github.com/sunpy/sunpy/issues/1442 Related issue]
-  Real time data is downloaded and visualized and probably explained with some documentation.
+* missing data sources like DISCOVR are added - [https://github.com/sunpy/sunpy/issues/1442 Related issue]. Real time data is downloaded and visualized and probably explained with some documentation.
 * A database is created where these  data is saved and which contains the metadata of these images.
 * A web application is created to display latest images and to allow browsing and querying the database for old images.
 
 
 === Work Schedule ===
 {|
-|
-
+|                  Time Period                  ||         Work Plan
+|-
+|    May 4th - May 30th      (Community Bonding Period)             ||* Discuss with mentors about which specific parts of the Sunpy library need to be integrated and why it is crucial to be included.
+* Talk with mentors regarding DISCOVR, understand more of it.
 
 
 
