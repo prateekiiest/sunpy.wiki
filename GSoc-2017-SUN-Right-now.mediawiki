@@ -93,7 +93,21 @@ Some of them include:
 
 === Abstract ===
 
+In this project it is required to visualize real time and past images of the Sun on a website. This is done by combining the different modules or libraries under Sunpy with a flask or similar application. 
 
+
+
+=== Deliverable ===
+
+* missing data sources like DISCOVR are added - [https://github.com/sunpy/sunpy/issues/1442 Related issue]
+  Real time data is downloaded and visualized and probably explained with some documentation.
+* A database is created where these  data is saved and which contains the metadata of these images.
+* A web application is created to display latest images and to allow browsing and querying the database for old images.
+
+
+=== Work Schedule ===
+{|
+|
 
 
 
