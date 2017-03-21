@@ -295,6 +295,7 @@ Any remaining amount of work is finished during this period.
 
 
 === Benefits to the Community ===
+I have always a fascination for Astronomy and I am excited to be able to do my utmost to contribute to such a project. 
 The website of SunPy is still in development state. I believe that by the time I complete this project I would be able to give a new look to the website along with improved content and features which will be beneficial for all users who want to use Sunpy for knowing about the software and also using it for their project work. 
 -------------
      
@@ -310,6 +311,7 @@ The website of SunPy is still in development state. I believe that by the time I
 |-
 |* [https://github.com/sunpy/sunpy/pull/2022 Update rescale.py #2022]   || [https://github.com/sunpy/sunpy/issues/2020  #2020 reshape_image_to_4d_superpixel array seems broken]
 |-
+|* [https://github.com/sunpy/sunpy/pull/2049 Added documentation for database/tests #2049] || [https://github.com/sunpy/sunpy/issues/732 database tests depend on data/tests dir #732]
 |}
 
 
@@ -321,13 +323,15 @@ The website of SunPy is still in development state. I believe that by the time I
 |-
 |* [https://github.com/sunpy/sunpy/issues/2031 AttributeError for BufferedIOBase while running python setup.py build_docs -o : #2031]
 |-
+|* [https://github.com/sunpy/sunpy/issues/2033 Spectrogram Attributes not Documented Well #2033]
 |}
 
 ------------
 
 
 === My Design for the Website ===
-I have already started with the design. I am also preparing a slide for presenting it.
+
+I have already started with the design by preparing a slide.
 My work for the site so far:
 * [https://github.com/prateekiiest/sunpy_myrepo/blob/master/home.jpg Sunpy Home 1]
 * [https://github.com/prateekiiest/sunpy_myrepo/blob/master/sunweb.gif Sunpy Page Home 2] 
@@ -335,6 +339,12 @@ My work for the site so far:
 * [https://github.com/prateekiiest/sunpy_myrepo/blob/master/blogsun.jpg Blog Section]
 * [https://github.com/prateekiiest/sunpy_myrepo/blob/master/contribute%20sun.jpg Contribute Section]
 
+Implementation of the registry. 
+* [https://github.com/prateekiiest/sunpy_myrepo/blob/master/sunpyaffiliated.jpg Sunpy Affiliated Packages]
+* [https://github.com/prateekiiest/sunpy_myrepo/blob/master/featuredpack.jpg Featured Packages]
+* [https://github.com/prateekiiest/sunpy_myrepo/blob/master/registry.jpg Registry of Affiliated Packages]
+
+The design is not final and is bound to change upon mentor's decision.
 -----------
 
 === Software Packages to be used ===   
@@ -358,7 +368,7 @@ I have not participated in GSoC before. This is the first time that I would be p
 
 Are you also applying to other projects?
 
-No. This is the only project and SunPy is the only organization that I have applied for.
+No. This is the only project and SunPy under OpenAstronomy is the only organization that I have applied for.
 
 -----------
 
@@ -403,5 +413,5 @@ Yes, I am eligible to receive payments from Google. For any queries, clarificati
 
 * '''Interests'''
 ** Love Painting.
-** Love playing football and swimming.  
+** Love swimming and blogger.  
 ------------------------------
