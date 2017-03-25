@@ -126,7 +126,12 @@ They would also get to download past images of the Sun by querying the database 
 |July 28th - August 21st ||
 |-
 |August 21st - August 29th (Submission of final work product and mentor evaluation) ||
-
+|-
+|29th August - 5th September (1 week) || Mentors submit final project reports to Google.
+|-
+|6th September  ||  Final results of Google Summer of Code 2016 announced.
+|-
+|}
 
 
 
