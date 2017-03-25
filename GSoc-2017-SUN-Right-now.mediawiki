@@ -115,7 +115,22 @@ They would also get to download past images of the Sun by querying the database 
 * Talk with mentors regarding DISCOVR, understand more of it.
 * Discuss with mentors about downloading procedure and saving of real time data. 
 |-
-|  May 30th - June 30th || Create database
+|  May 30th - June 25th || Create database for storing the real time data. All the real time images, data can be saved into this database created. The database will be updated every time, new data comes. Users will be able to download these data and use this for their convenience.
+|-
+|June 25th - June 30th (Phase 1 Evaluation) || I will dedicate this time to fixing bugs, writing tests. ******
+|-
+|June 30th - July 24th ||
+|-
+|July 24th - July 28th ||
+|-
+|July 28th - August 21st ||
+|-
+|August 21st - August 29th (Submission of final work product and mentor evaluation) ||
+
+
+
+
+
 
 
 
