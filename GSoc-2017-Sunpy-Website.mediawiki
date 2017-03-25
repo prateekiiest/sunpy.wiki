@@ -214,17 +214,18 @@ Lastly,
 
     
 {|
-|  '''Time Period'''    ||             '''                My Work  Plan'''    
+|  '''Time Period'''    ||  -----------   || '''                My Work  Plan'''     ||       -------------
 |-
-|          '''Community Bonding Period'''                       ||           
+|          '''Community Bonding Period'''                       ||         '''First Week'''               ||     '''Second Week''' || '''Third Week'''
 |-
 | 4 May - 29 May     ||* Dedicate this time to knowing more about the project, the project code base and the ''Documentation''.
+
 * Discuss with mentors about the  design of the website and what tools that will be required for this.
-* Discuss with my mentors  which particular features they want me to include the website and the documentation. 
-* Finalize  the design of the website. 
+|* Discuss with my mentors  which particular features they want me to include the website and the documentation. 
+|* Finalize  the design of the website. 
 * Go through the code work of the Sunpy website, and clear my doubts from mentors regarding how the website can be used by any static site generator like Jekyll, or any future technologies.
 |-
-|        '''First Part of the Project starts'''                         ||         
+|        '''First Part of the Project starts'''          '''First Week'''               ||     '''Second Week''' || '''Third Week'''                 
 |-
 |30 May - 25 June(Work Period)   || 
 * Build the website with the finalized design.
@@ -271,7 +272,7 @@ Lastly,
 |-
 |  28 July                            ||  '''Phase 2 Evaluation deadline'''
 |-
-| 29 July - August 8                  ||* '''Buffer Period'''
+| 29 July - August 21                  ||* '''Buffer Period'''
 Any remaining amount of work is finished during this period.
 * Any issues remaining is addressed to during this time.
 |-
@@ -279,7 +280,7 @@ Any remaining amount of work is finished during this period.
 |-
 |   Final week: Students submit their final work product and their final mentor evaluation.           || 
 |-
-|August 9 - August 28  ||* Improve documentation.
+|August 21 - August 28  ||* Improve documentation.
 * Fix some typing errors under documentation.
 * Give documentation to some attributes under API Reference which were not addressed to.
 * Give a more detailed description to Installation Procedures specially for installing Sunpy on top of Anaconda related to issues - [https://github.com/sunpy/sunpy/issues/1704 #1704] and [https://github.com/sunpy/sunpy/issues/1618 #1618]
