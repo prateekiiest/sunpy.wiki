@@ -381,6 +381,19 @@ The design is not final and is bound to change upon mentor's decision.
 --------------
 
    
+=== References ===
+
+'''Webpages'''
+* [http://www.lostdecadegames.com/blog-author-attribution-using-jekyll/ Blog Author attribution using Jekyll]
+* [https://css-tricks.com/building-a-jekyll-site-part-1-of-3/ Building a Jekyll Site - Converting a Static Website To Jekyll]
+* [https://jekyllrb.com/docs/migrations/ Blog migrations]
+* [http://davidlynch.org/blog/2016/01/migrating-from-jekyll-to-wordpress/ Migrating from Jekyll to WordPress]
+* [http://stackoverflow.com/questions/14622698/customize-sphinxdoc-theme Customize Sphinxdoc Theme]
+
+'''Videos'''
+* [https://www.youtube.com/watch?v=iWowJBRMtpc Getting Started with Jekyll]
+* [https://www.youtube.com/watch?v=oJsUvBQyHBs Sphinx & Read the Docs]
+
 
 
 == GSoC ==
@@ -428,13 +441,14 @@ Yes, I am eligible to receive payments from Google. For any queries, clarificati
 ** ''[https://github.com/prateekiiest/boston_housing Boston Housing]''
 ** ''Image Processing Minesweeper Robot using Arduino.''
 ** ''Obstacle Avoider Robot using Arduino and Raspberry Pi.''
-** ''Other Projects on [https://www.linkedin.com/in/prateek-chanda-iiest/ My LinkedIn Profile]
+** ''Other Projects on [http://aboutmeprateek.blogspot.in/2017/03/projects.html My Blog -> Projects]
 * '''Volunteering Opportunities''' : 
 ** ''I am currently volunteering for Code.org.''
 ** ''I also volunteered at '''TEDxIIEST''' in 2016.''
-** ''In the coming months of August - September I would like to organize a Google CS First club at my school.
+** ''In the coming months of August - September I have planned to organize a Google CS First club at my school.
 
 * '''Interests'''
 ** Love Painting.
-** Love swimming and blogger.  
+** Love swimming and blogging.
+** An active writer on Quora  
 ------------------------------
