@@ -475,7 +475,7 @@ Yes, I am eligible to receive payments from Google. For any queries, clarificati
 
 * '''Education''' : ''I am a second year undergraduate at Indian Institute of Engineering Science and Technology, Shibpur, India and I am pursuing my majors in Computer Science and Engineering.''
 
-* '''Interests''' : ''My interests are in Machine Learning, Algorithms and Statistical Data Analysis.''
+* '''Interests''' : ''My interests are in Website Designing, Algorithms and Data Analysis.''
 
 * '''Courses Taken''' : ''I took a course on 'Python for Research' quite recently and also a course on Ruby''
 
