@@ -211,15 +211,14 @@ Lastly,
 * The sphinx theme is developed having the same design as that of the website.
 * This theme is now used for the Sunpy Documentation and for other affiliated packages for Sunpy.
 
+
 ---------
 
 
 
 
 === Work Schedule ===
-
-
-    
+   
 {|
 |  '''Time Period'''    ||   '''                My Work  Plan'''     
 |-
