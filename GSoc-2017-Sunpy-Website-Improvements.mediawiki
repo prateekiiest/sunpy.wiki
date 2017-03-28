@@ -323,7 +323,7 @@ The website of SunPy is still in development state. I believe that by the time I
      
 === My Contribution to Sunpy so far ===
 {|
-| '''Pull Requests Opened'''   ||  '''Corresponding Issues'''
+| '''Pull Requests'''   ||  '''Corresponding Issues'''
 |-
 |* [https://github.com/sunpy/sunpy/pull/2010 Update dimensions metadata when resampling a map: ''#2010'']   ||  [https://github.com/sunpy/sunpy/issues/1870 #1870 Update dimensions metadata when resampling a map]
 |-
@@ -334,7 +334,17 @@ The website of SunPy is still in development state. I believe that by the time I
 |* [https://github.com/sunpy/sunpy/pull/2022 Update rescale.py #2022]   || [https://github.com/sunpy/sunpy/issues/2020  #2020 reshape_image_to_4d_superpixel array seems broken]
 |-
 |* [https://github.com/sunpy/sunpy/pull/2049 Added documentation for database/tests #2049] || [https://github.com/sunpy/sunpy/issues/732 database tests depend on data/tests dir #732]
+|-
+|* [https://github.com/sunpy/sunpy/pull/2059 Update README.md Matrix Org linked #2059]    ||  Issue opened up in Riot Room
+|-
+|* [https://github.com/sunpy/sunpy/pull/2034 Update spectrogram.py #2034]     ||   ----
+|-
+|* [https://github.com/sunpy/sunpy/pull/2042 Update vso.py #2042]      ||  ----
+|-
+
 |}
+
+** More to be added
 
 
 
