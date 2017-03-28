@@ -330,31 +330,33 @@ The website of SunPy is still in development state. I believe that by the time I
      
 === My Contribution to Sunpy so far ===
 {|
-| '''Pull Requests'''   ||  '''Corresponding Issues'''
+| '''Pull Requests'''   ||  '''Corresponding Issues'''     ||       '''Status'''
 |-
-|* [https://github.com/sunpy/sunpy/pull/2010 Update dimensions metadata when resampling a map: ''#2010'']   ||  [https://github.com/sunpy/sunpy/issues/1870 #1870 Update dimensions metadata when resampling a map]
+|* [https://github.com/sunpy/sunpy/pull/2010 Update dimensions metadata when resampling a map: ''#2010'']   ||  [https://github.com/sunpy/sunpy/issues/1870 #1870 Update dimensions metadata when resampling a map]   || Closed
 |-
-|* [https://github.com/sunpy/sunpy/pull/2011 Updated some documentation in the Sunpy/data/test: ''#2011'']   ||   [https://github.com/sunpy/sunpy/issues/732 #732 database tests depend on data/tests dir]
+|* [https://github.com/sunpy/sunpy/pull/2011 Updated some documentation in the Sunpy/data/test: ''#2011'']   ||   [https://github.com/sunpy/sunpy/issues/732 #732 database tests depend on data/tests dir]   || Open
 |-
-|* [https://github.com/sunpy/sunpy/pull/2029 Update time.py Removed extract_time: ''#2029'']   || [https://github.com/sunpy/sunpy/issues/2024 #2024 Remove extract_time function]
+|* [https://github.com/sunpy/sunpy/pull/2029 Update time.py Removed extract_time: ''#2029'']   || [https://github.com/sunpy/sunpy/issues/2024 #2024 Remove extract_time function]     ||  Merged
 |-
-|* [https://github.com/sunpy/sunpy/pull/2022 Update rescale.py #2022]   || [https://github.com/sunpy/sunpy/issues/2020  #2020 reshape_image_to_4d_superpixel array seems broken]
+|* [https://github.com/sunpy/sunpy/pull/2022 Update rescale.py #2022]   || [https://github.com/sunpy/sunpy/issues/2020  #2020 reshape_image_to_4d_superpixel array seems broken]    ||    Merged
 |-
-|* [https://github.com/sunpy/sunpy/pull/2049 Added documentation for database/tests #2049] || [https://github.com/sunpy/sunpy/issues/732 database tests depend on data/tests dir #732]
+|* [https://github.com/sunpy/sunpy/pull/2049 Added documentation for database/tests #2049] || [https://github.com/sunpy/sunpy/issues/732 database tests depend on data/tests dir #732]  || Open
 |-
-|* [https://github.com/sunpy/sunpy/pull/2059 Update README.md Matrix Org linked #2059]    ||  Issue opened up in Riot Room
+|* [https://github.com/sunpy/sunpy/pull/2059 Update README.md Matrix Org linked #2059]    ||  Issue opened up in Matrix Channel     || Merged
 |-
-|* [https://github.com/sunpy/sunpy/pull/2034 Update spectrogram.py #2034]     ||   ----
+|* [https://github.com/sunpy/sunpy/pull/2034 Update spectrogram.py #2034]     ||   Small codework alongwith documentation   || Open
 |-
-|* [https://github.com/sunpy/sunpy/pull/2042 Update vso.py #2042]      ||  ----
+|* [https://github.com/sunpy/sunpy/pull/2042 Update vso.py #2042]      ||  Some documentation added   || Merged
 |-
-|* [https://github.com/sunpy/sunpy/pull/2011 Updated tests for resampling Generic Map and some documentation in the Sunpy/data/test. #2011]   || 
+|* [https://github.com/sunpy/sunpy/pull/2011 Updated tests for resampling Generic Map and some documentation in the Sunpy/data/test. #2011]   || [https://github.com/sunpy/sunpy/issues/732 database tests depend on data/tests dir #732] || Closed
 |-
-|* [https://github.com/sunpy/sunpy/pull/1980 show_colormaps() should check how much display is available Update cm.py #1980]      ||    ----- 
+|* [https://github.com/sunpy/sunpy/pull/1980 show_colormaps() should check how much display is available Update cm.py #1980]      ||   [https://github.com/sunpy/sunpy/issues/1781 show_colormaps() should check how much display room is available #1781]|| Closed
 |-
-|* [https://github.com/sunpy/sunpy/pull/2052 suds-py3 does not work with VSO added documentation #2052]  ||  ---- 
+|* [https://github.com/sunpy/sunpy/pull/2052 suds-py3 does not work with VSO added documentation #2052]  || [https://github.com/sunpy/sunpy/issues/1912 VSOClient.query returns no result in Python 3.5 #1912] || Closed
 |-
-|* [https://github.com/sunpy/sunpy/pull/2054 Update README.md #2054]     ||     -----
+|* [https://github.com/sunpy/sunpy/pull/2054 Update README.md #2054]     ||  [https://github.com/sunpy/sunpy/issues/2053 README badges broken #2053]  || Merged
+|-
+|* [https://github.com/sunpy/sunpy.github.io/pull/65 Update help.html Link updated to matrix #65]   || Issue opened up in matrix channel   || Merged
 |}
 
 
@@ -370,6 +372,11 @@ The website of SunPy is still in development state. I believe that by the time I
 |* [https://github.com/sunpy/sunpy/issues/2031 AttributeError for BufferedIOBase while running python setup.py build_docs -o : #2031]
 |-
 |* [https://github.com/sunpy/sunpy/issues/2033 Spectrogram Attributes not Documented Well #2033]
+|-
+|* [https://github.com/sunpy/sunpy/issues/2053 README badges broken #2053]
+|-
+|* [https://github.com/sunpy/sunpy/issues/2046 Code not showing up in maps.rst for plotting keywords and colormap section #2046]
+|-
 |}
 
 ------------
@@ -414,10 +421,10 @@ The design is not final and is bound to change upon mentor's decision.
 -----------
 
 === Software Packages to be used ===   
+
 * '''Sphinx''' : Sphinx is a tool that allows us to create as many restructured documents as we want and then it merges them together into a single website or a book. It uses HTML, LaTeX as its output format. 
-* '''Numpy''' : Since, the project involves working with scientific data. This requires the use of Numpy.
+
 * '''Jekyll''' : Jekyll is a tool to transform any plain text into static websites and blogs. The current Sunpy website uses Jekyll. 
-* '''Graphviz''' : Graphviz is open source graph visualization software. Graph visualization is a way of representing structural information as diagrams of abstract graphs and networks. We need it mainly for designing any structural information as diagrams like here ([http://docs.sunpy.org/en/latest/code_ref/roi.html Class Inheritance Diagram]).
 
 
 
