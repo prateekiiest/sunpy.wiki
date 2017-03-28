@@ -341,8 +341,15 @@ The website of SunPy is still in development state. I believe that by the time I
 |-
 |* [https://github.com/sunpy/sunpy/pull/2042 Update vso.py #2042]      ||  ----
 |-
-
+|* [https://github.com/sunpy/sunpy/pull/2011 Updated tests for resampling Generic Map and some documentation in the Sunpy/data/test. #2011]   || 
+|-
+|* [https://github.com/sunpy/sunpy/pull/1980 show_colormaps() should check how much display is available Update cm.py #1980]      ||    ----- 
+|-
+|* [https://github.com/sunpy/sunpy/pull/2052 suds-py3 does not work with VSO added documentation #2052]  ||  ---- 
+|-
+|* [https://github.com/sunpy/sunpy/pull/2054 Update README.md #2054]     ||     -----
 |}
+
 
 ** More to be added
 
