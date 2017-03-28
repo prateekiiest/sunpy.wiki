@@ -149,6 +149,9 @@ While working on with the code and also for the installation procedures, I had t
 
 ------
 
+
+=== Milestones and Deliverable ===
+
 ;'''Dividing the project into two parts'''
 
 
@@ -179,14 +182,16 @@ While working on with the code and also for the installation procedures, I had t
 
 '''Extensions to this project I would work on '''
 
-{|
+{|   
+|'''Extensions to the project'''     ||   '''Description of the extension'''  || '''Why this extension was chosen'''
+|-
 | ''Improve the content of the SunPy website''  || * The Sunpy website does not contain much tutorials in the gallery section, especially on maps, roi and some more.
 * Also, I want to create a FAQ (Frequently Asked Questions) section in order to address some common questions from the beginners.
 * I would like to upload some video lectures and presentations previously being produced from the community on the website.
-* I would also add some more content about the instruments used here, and also some links for resources related to various issues. I would also add more about some of the core features of the latest version, so that new users can get a better understanding of the software.
+* I would also add some more content about the instruments used here, and also some links for resources related to various issues. I would also add more about some of the core features of the latest version, so that new users can get a better understanding of the software.    ||  
 |-
 | Implement a registry of SunPy Affiliated packages on the website || *Add more about some of the core features of the latest version, so that new users can get a better understanding of the software.
-* Create a registry of Sunpy dependencies and the affiliated packages on the website in a prescribed format under a separate section. 
+* Create a registry of Sunpy dependencies and the affiliated packages on the website in a prescribed format under a separate section.    ||   The Affiliated Packages are registered with the SunPy Project to benefit from the publicity and support available within the SunPy community, while maintaining their independence and control over the package.As a community-driven project SunPy encourages contributions from a diverse group of people on a wide range of software. Not all solar physics software falls within the remit of the core SunPy library, and some software developers may wish to maintain a degree of control over their software than it being part of the core library would afford them. Both of these reasons provide motivation for software which is associated with SunPy but not contained within the core library. Having an association with SunPy will provide advantages to these packages, such as the knowledge of the SunPy community and the publicity provided by SunPy, while also allowing the whole SunPy ecosystem to grow and provide useful tools to a larger audience.
 |-
 
 |} 
@@ -194,17 +199,9 @@ While working on with the code and also for the installation procedures, I had t
 Lastly,
 * The sphinx theme is developed having the same design as that of the website.
 * This theme is now used for the Sunpy Documentation and for other affiliated packages for Sunpy.
-------------
 
-=== Milestones and Deliverable ===
+---------
 
-* Discussed with project mentors which tools or software packages are required for the project.
-* Discussed with mentors about the design of the website and implemented the design.
-* Created the sphinx theme having same design as the website for the documentation.
-* Completed extensions to the project
-** Improved of the website content.
-** Created a registry of Sunpy affiliated packages.
--------------- 
 
 
 
@@ -400,7 +397,7 @@ Implementation of the registry.
 
 ----
 
-''''Registry'''
+'''Registry'''
 [[https://github.com/prateekiiest/sunpy_myrepo/blob/master/registry.jpg]]
 
 The design is not final and is bound to change upon mentor's decision.
