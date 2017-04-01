@@ -93,18 +93,29 @@ Some of them include:
 
 === Abstract ===
 
+Solar activity has a huge impact on both HF(High Frequency) Radio Communications and Satellite Communications and also on space weather and GPS systems. The Sun releases magnetic energy in the form of X-Rays, high energy particles and radio waves. Hence it is really important to track this solar activity (radiation of energy at different levels and its variation with time).
+Solar flares are nothing but sudden release of huge amount of magnetic energy. Large solar x-ray flares can change the Earth’s ionosphere, which blocks high-frequency (HF) radio transmissions on the sunlit side of the Earth. Solar flares are also associated with Coronal Mass Ejections (CMEs) which can ultimately lead to geomagnetic storms.
+
 In this project it is required to visualize real time and past images of the Sun on a website. This is done by combining the different modules or libraries under Sunpy with a flask or similar application. 
-
-Users can get recent images of the Sun, download them and get to know the details of the image.
-
+Users can get the recent data, the X-ray flux, proton-flux and electron-flux plots and download them. 
 They would also get to download past images of the Sun by querying the database (where the real time data has been saved and contains the metadata of the images).
+
+
+
+===Project Goals===
+
+* A DSCOVR client for Fido.
+* A new instrument added to GOES for obtaining proton and electron flux data.
+* A website which serves solar activity data with recent along with past data.
+
 
 
 === Deliverable ===
 
-* missing data sources like DISCOVR are added - [https://github.com/sunpy/sunpy/issues/1442 Related issue]. Real time data is downloaded and visualized and probably explained with some documentation.
-* A database is created where these  data is saved and which contains the metadata of these images.
+* missing data sources like DISCOVR are added - [https://github.com/sunpy/sunpy/issues/1442 Related issue]. Real time data(solar radiation data) is downloaded and visualized and probably explained with some documentation. So required to create a Fido client which will receive data from DSCOVR.  
+* Database is designed where these  data is saved and which contains the metadata of these images.
 * A web application is created to display latest images and to allow browsing and querying the database for old images.
+
 
 
 === Work Schedule ===
@@ -114,13 +125,11 @@ They would also get to download past images of the Sun by querying the database 
 |          '''Community Bonding Period'''                       ||         '
 |-
 | '''4 May - 29 May'''     || ;First Week  
-:* Dedicate this time to knowing more about the project, the project code base and the ''Documentation''.
-
-:* Discuss with mentors about the  design of the website and what tools that will be required for this. 
-
+:* Get familiar with the code_base , as to which modules under Sunpy needs to be integrated.
+:* Get to know about Flask and its application.
 ;Second Week
 
-:* Discuss with my mentors  which particular features they want me to include the website and the documentation.    
+:* Setting up the database.
 
 ;Third Week
 :* Finalize  the design of the website.   
