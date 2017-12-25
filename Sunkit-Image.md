@@ -2,8 +2,7 @@
 # Organization: SunPy in OpenAstronomy 
 
 
-## Sun, Right now! 
-
+## Sunkit Image Development
 
 
 ----------------------
@@ -57,5 +56,14 @@ This project aims at building the foundations of the `sunkit-image`- a SunPy aff
 * Using of `sunpy.coordinates` for the differential rotation code under `sunpy.physics` module.
 * Implementation of the image warping method for the `differential rotation` code.
 * Implementation of the OCCULT-2 Algorithm for coronal loop tracing.
+
+### Detailed Description
+
+* **Porting the Multi-Gaussian Algorithm**
+
+* **Occult-2 Algorithm Implementation**
+
+
+## Timeline
 
 
