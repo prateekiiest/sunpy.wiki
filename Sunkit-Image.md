@@ -39,6 +39,11 @@
 
 ---------------
 
+## Contributions so far
+
+
+---------------
+
 ## Project Proposal
 
 #### Project: Develop sunkit-image
