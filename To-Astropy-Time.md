@@ -38,13 +38,18 @@ Hence redesigning `sunpy.time.parse_time` function according to the `astropy.Tim
 
 ### Proposed Solution
 
+First it should be made possible to add new time formats under `parse_time` function.
+
+
 ### Timeline
 
 | Time Period |  My Work Plan  |     
 |:-------------:|:-------------:|
-|May 14 - Jun 11| Dedicate this time to knowing more about the project, the project code base and the Documentation.
-|                  
-
-
+|May 14 - Jun 11| Dedicate this time to knowing more about the project, work with mentors and discuss with them the desired changes to parse_time. Start working on refactoring the `parse_time` function on adding features like Time formats for TAI, TDB and others. Work on precision implementation in the current function with guidance to `astropy.time.Time.precision`. Remaining part of the time period will be dedicated to working on additional features as described by mentors.| 
+|Jun 11 -Jun15|  **Phase 1 Evaluation** -  Start working on the tests for the newly designed function. Apart from this, I will try to complete as much as documentation possible |
+|Jun 15 - Jul 9| Once the function is set up, I will use the modified function and replace all usage of previous `parse_time` function with the newly designed one. This will require changes to most of the `sunpy.net` modules like `helio`, `vso`. Much of the code in each of these modules will need to be modified a bit in order to tune in to the newly designed function.|                                                                                 |
+|Jul 9 - Jul 13|**Phase 2 Evaluation** Will complete transition of `sunpy.net` to use `astropy.time.Time`. Cover up any remaining related issues during this time|                 
+|Jul 13 - August 6 |Work on increasing test coverage wherever its required. Provide a more detailed documentation along with support examples for the user to correlate to.|
+|August 6 - 14|**Final Week** - See to if there exist any bugs that was not addressable before. Any pending work or issues will be addressed to during this time|
 
 
