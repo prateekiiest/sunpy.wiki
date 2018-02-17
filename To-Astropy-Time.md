@@ -38,7 +38,26 @@ Hence redesigning `sunpy.time.parse_time` function according to the `astropy.Tim
 
 ### Proposed Solution
 
-First it should be made possible to add new time formats under `parse_time` function.
+There are many shortcomings in `parse_time` function as discussed above which we shall overcome as part of this GSOC project. The following shows a point wise demerit of `parse_time` and its possible solution using `astropy.time.Time`
+
+*  **Working on time strings and setting the format**
+   - `parse_time` does not support any provision for different time formats like `iso`, `isot` and `fits` to name a few.
+      The following code throws an error while parsing time string of `utc` format in `parse_time`.
+      
+      `from sunpy.time import parse_time 
+       parse_time('2011-01-01T00:10:00.000(UTC)')` 
+
+       while we can easily do so in case of `astropy.time.Time`
+       > import astropy.time as r
+
+       > x = r.Time('2011-01-01T00:10:00.000(UTC)')
+
+       So one possible solution is to check if the given time string is of the above type. If the time string is of the 
+       above format '2011-01-01T00:10:00.000(UTC)' then we can define a new function , say `diff_format()`to take such 
+       string as input and return `astropy.time.Time` instance. Later we can make a check if the input string is of the 
+       above format, then we can just call the `diff_format()` function within the `parse_time`.
+
+
 
 
 ### Timeline
