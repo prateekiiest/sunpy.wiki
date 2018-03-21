@@ -6,14 +6,11 @@
 
 #### Student Information
 
+
 * **Name**: Prateek Chanda
-
 * **Time Zone** : +05:30 GMT
-
 * **IRC Handle** : prateekiiest
-
 * **Github ID**: [prateekiiest](https://github.com/prateekiiest)
-
 * **Blog**  - [Prateek Chanda @Medium](medium.com/@prateekkol21)
 * ** LinkedIn** : [My LinkedIn Profile](https://www.linkedin.com/in/prateek-chanda-iiest/)
 * **Website** : [CodeFolio](https://prateekiiest.github.io)
@@ -25,11 +22,8 @@
 
 
 *     University: Indian Institute of Engineering Science and Technology, Shibpur
-
 *        Major: Computer Science and Engineering
-
 *        Current Academic Year : Third Year
-
 *       Graduate Year: 2019
 
 ---------
@@ -37,93 +31,100 @@
 #### Experience In Programming
 
 
-*  I am currently working on a Project to create a high altitude experimental probe which would gather data about    the atmosphere at a height of 50 km and also send live feed data about the horizon and the earth from that   height.The Project is currently being funded by University of Boston.   [https://iiestastrophel.wordpress.com/project-horizon/  Project Horizon]
-
+* I have been involved in open source for the past 2 years and been contributing to different open source projects including Algorithms based and Python based Desktop Applications.
 *  Intermediate knowledge of Python for Data Science and Statistical Analysis.
-
 *   I have contributed to some projects on Algorithms. Hence I am comfortable in working with Git and using GitHub.
-*   An active coder on [https://www.hackerrank.com/prateekkol2103 Hackerrank] and [https://www.hackerearth.com/@prateekkol21/ HackerEarth].
-
+*   An active coder on [HackerRank](https://www.hackerrank.com/prateekkol2103) and [HackerEarth](https://www.hackerearth.com/@prateekkol21/ HackerEarth).
 *   I am comfortable in doing programs in Python. I did two major projects on Machine Learning in Python which majorly  uses statistical analysis (pandas, numpy) and the use of Jupyter Notebook. These were  project works for Udacity Machine Learning Nanodegree:
-**  [https://github.com/prateekiiest/titanic_survival_exploration Titanic Survival Exploration]
-**  [https://github.com/prateekiiest/boston_housing Boston Housing]
-
-'''Experience in Website Development'''
-
-*   Intermediate knowledge about CSS, PHP.
-*   I took a course on Front-End Web Development from Udacity and I learnt about the basics of CSS, JavaScript, HTML. I did some projects corresponding to Web Development:
+ -  [Titanic Survival Exploration](https://github.com/prateekiiest/titanic_survival_exploration)
+ -  [Boston Housing](https://github.com/prateekiiest/boston_housing)
+* I worked recently on one of my personal projects based in python which saw many active participation from different communities. The project being called [Code Sleep Python](https://github.com/prateekiiest/Code-Sleep-Python). It is a project
+based in python for building desktop applications and games in python.
+* I did one research internship previous year on machine learning at CNERG research Lab, IIT Kharagpur where I worked on a data mining project using Python.
 
 
-** [https://github.com/prateekiiest/popular-movies-stage-1 popular-movies-stage-1]
-** [https://github.com/prateekiiest/Animal-Trading-Cards Animal-Trading-Cards]
-** [https://github.com/prateekiiest/Project-Mockup-to-Article Project-Mockup-to-Article]
+#### Hackathons and Open Source experience
 
-----
-
-
-== Hackathons and Open Source experience ==
-
-* '''Go-Hack Idea 2016''': I participated in Go-Hack Idea in 2016 where I proposed an idea on smart home security systems along with some small implementations using Adruino, Raspberry Pi.
-
-* '''Contributing to Organisations like The Algorithms''': I had been contributing to some open source organisations and repositories for the past two years.
-Some of them include:
-** [https://github.com/codeIIEST/Algorithms CODEIIEST]  - [https://github.com/codeIIEST/Algorithms/graphs/contributors My Contribution to this repository]
-** [https://github.com/TheAlgorithms/Python The Algorithms] - [https://github.com/TheAlgorithms/Python/graphs/contributors My Contribution to this repository]
-** [https://github.com/MrBlaise/learnpython Python Algorithms] - [https://github.com/MrBlaise/learnpython/graphs/contributors My Contribution to this repository]
-** [https://github.com/geekcomputers/Python GeekComputers] - [https://github.com/geekcomputers/Python/commits?author=prateekiiest My Contribution to this repository]
-** [https://github.com/udacity/ud120-projects Udacity Projects] - [https://github.com/udacity/ud120-projects/pulls?q=is%3Apr+author%3Aprateekiiest+is%3Aclosed My Contribution to this repository]
-** [https://github.com/TheAlgorithms/C Algorithms] - [https://github.com/TheAlgorithms/C/graphs/contributors My Contribution to this repository]
-** [https://github.com/karan/Projects-Solutions Simple Projects] - [https://github.com/karan/Projects-Solutions/pulls/prateekiiest My Contribution to this repository]
-
---------------
+* Go-Hack Idea 2016:  I participated in Go-Hack Idea in 2016 where I proposed an idea on smart home security systems along with some small implementations using Adruino, Raspberry Pi.
+* Contributing to Organizations like FOSSASIA and other small organisations: I had been contributing to some open source organizations and repositories for the past two years.
+I  have currently total 163 Pull Requests done so far and 72 issues being worked so far.
+* Currently I have around 93 repository projects and among them 75 repositories (some big and some small projects) are the ones that I have contributed to. All my contributions can be seen on my [github profile](https://github.com/prateekiiest).
+* Mentored students under different Open Source events like Hacktoberfest , Kharagpur Winter of Code and 24 Pull Requests on some of my own personal projects primarily written in Python.
+* Got the opportunity to speak at different Open Source Summits. Got invited to different developer conferences like RISE Hong Kong 2017, FOSSASIA Open Tech , Google Developers Solve for India among others.
+* Currently I am the GitHub Campus Expert of my college and along with direct support from GitHub I am helping to grow my community in campus, involving more people in Open Source and coding.
 
 
 ---------------
 
 
-== Interest In OpenAstronomy ==
+#### Interest In OpenAstronomy
 
 OpenAstronomy consisting of 8 sub-organisations is a collaboration between open source astronomy and astrophysics projects that are being used by researchers around the world to study our universe. The analysis of data obtained from observatories like SDO , Hubble Space Telescope helps multiple types of research from being able to forecast a solar storm to detect planets in other stars.
 
-'''Astronomy is at the frontier of science.''' There are new discoveries made all the time.
+**Astronomy is at the frontier of science.** There are new discoveries made all the time.
 
 I had always a love for the sky and a kind of childhood fascination in the field astronomy and to me its feels amazing to see real time data of the Sun , captured just a few hours back, in my computer screen and I am able to analyse those data obtained.
 The organisation is inspiring new developers like me to join the open source community and build the project code base together with lead developers and that is where I find the joy of Open Source.
 It has been really a great experience contributing to Sunpy since I joined the Sunpy community.
 
-OpenAstronomy along with Google Summer of Code has given me this opportunity to be a part of these huge project work on Solar Data Analysis and I feel it as a privilege to contribute to such an open-source software in the field of astronomy.
+I did not qualify for my first GSOC with Open Astronomy back in 2017. But I did not give up. I loved the project and wanted to contribute as much as I can. Having been worked with the SunPy project for the past 1 year, I learnt many new things in open source, team management, writing long lines of code and lastly the joy of your contribution being accepted.
+
+OpenAstronomy along with Google Summer of Code will give me this opportunity to be a part of these huge project work on Solar Data Analysis and I feel it as a privilege to contribute to such an open-source software in the field of astronomy.
 
 
-### My Contribution to Sunpy so far ###
+###  Contribution to Sunpy
+
+I have been involved with the SunPy project for the past 1 year contributing since December 2016. And I am delighted to be a part of consecutive 7 version releases of SunPy and am grateful to being
+acknowledged for my work.
 
 | Pull Requests |  Corresponding Issue | Status |
 |:-------------:|:-------------:|:-------------:|
 |[More Mapcubes Examples - Gallery Examples #2455](https://github.com/sunpy/sunpy/pull/2455)| [More examples in the gallery on simple map and mapcube manipulation #2413](https://github.com/sunpy/sunpy/issues/2413) | Open |
 | [ImageAnimatorWCS Update #2306](https://github.com/sunpy/sunpy/pull/2306)|[Ticklabel Control for ImageAnimatorWCS #2288](https://github.com/sunpy/sunpy/issues/2288) | Open |
 |[Remove Gamma usage in Map #2424](https://github.com/sunpy/sunpy/pull/2424)|[Gamma in map doesn't do anything #2333](https://github.com/sunpy/sunpy/issues/2333)|Merged|
-|[Finding Local Peaks in Solar Data - Gallery Update #2339
-](https://github.com/sunpy/sunpy/pull/2339)|Suggested this example| Merged|
-||||
-||||
-||||
+|[Finding Local Peaks in Solar Data - Gallery Update #2339](https://github.com/sunpy/sunpy/pull/2339 )| Suggested this example| Merged|
+|[Masking Hot Pixels](https://github.com/sunpy/sunpy/pull/2325)| Found Bug in Example| Merged|
+|[Brightest pixel location may occur at multiple position](https://github.com/sunpy/sunpy/pull/2319)|Found similar bug in Example| Merged |
+|[Brightest pixel location redundancy removed](https://github.com/sunpy/sunpy/pull/2318)|Removed Redundancy in Examples | Merged|
+|[differential_rotation.py rot_hpc to use sunpy.coordinates](https://github.com/sunpy/sunpy/pull/2107)|Enhancement from my side| Closed|
+|[Added documentation for suds-py3 incompatibility](https://github.com/sunpy/sunpy/pull/2073)| [VSOClient.query returns no result in Python 3.5](https://github.com/sunpy/sunpy/issues/1912)|Merged|
+|[Create north_offset_frame.py Gallery Example Added](https://github.com/sunpy/sunpy/pull/2066)|Gallery Example| Closed|
+|[Update README.md Matrix Org linked](https://github.com/sunpy/sunpy/pull/2059)|Enhancement | Merged |
+|[Update README.md](https://github.com/sunpy/sunpy/pull/2054)|[README badges broken](https://github.com/sunpy/sunpy/issues/2053)|Merged|
+|[suds-py3 does not work with VSO added documentation](https://github.com/sunpy/sunpy/pull/2052)|[VSOClient.query returns no result in Python 3.5](https://github.com/sunpy/sunpy/issues/1912)|Closed|
+|[Added documentation for database/tests](https://github.com/sunpy/sunpy/pull/2049)|[database tests depend on data/tests dir](https://github.com/sunpy/sunpy/issues/732)|Merged|
+|[Update vso.py](https://github.com/sunpy/sunpy/pull/2042)|Enhancement Documentation |Merged|
+|[Update spectrogram.py](https://github.com/sunpy/sunpy/pull/2034)|Enhancement, updating class formats|Closed|
+|[Update test_time.py ](https://github.com/sunpy/sunpy/pull/2030)| Enhancement tests| Closed|
+|[Update time.py Removed extract_time](https://github.com/sunpy/sunpy/pull/2029)|[Remove extract_time function](https://github.com/sunpy/sunpy/issues/2024)|Merged|
+|[Update rescale.py](https://github.com/sunpy/sunpy/pull/2022)|[reshape_image_to_4d_superpixel array seems broken](https://github.com/sunpy/sunpy/issues/2020)|Merged|
+|[Updated tests for resampling Generic Map and some documentation in the Sunpy/data/test](https://github.com/sunpy/sunpy/pull/2011) and [Update dimensions metadata](https://github.com/sunpy/sunpy/pull/2010) |[Update dimensions metadata when resampling a map](https://github.com/sunpy/sunpy/issues/1870)|Closed|
+|[show_colormaps() should check how much display is available Update cm.py ](https://github.com/sunpy/sunpy/pull/1980)|Enhancement on improving colormaps display| Closed|
+|[net.vso.attrs broken in RST fixed](https://github.com/sunpy/sunpy/pull/2300)|[Some docstrings for net.vso.attrs are not showing up correctly on RTD](https://github.com/sunpy/sunpy/issues/2299)| Closed|
 
 
+Contribution to SunPy Website
+
+| Pull Requests |  Corresponding Issue | Status |
+|:-------------:|:-------------:|:-------------:|
+|[help section Docs link updated](https://github.com/sunpy/sunpy.github.io/pull/92)|[Sunpy Documentation Link Showing Privacy Error](https://github.com/sunpy/sunpy.github.io/issues/91)| Merged |
+|[Sunpy Presentations and Talks Upload on the Site](https://github.com/sunpy/sunpy.github.io/pull/90)|Enhancement|Merged|
+|[Registry of Sunpy Affiliated Packages](https://github.com/sunpy/sunpy.github.io/pull/89)|Enhancement -Introducing Affiliated Packages Registry |Merged|
+|[Author attributes update](https://github.com/sunpy/sunpy.github.io/pull/77) and [Author names link to github under blog posts](https://github.com/sunpy/sunpy.github.io/pull/74)|Enhancement for Blogging System|Closed|
+|[Update bootstrap.css bootstrap version updated](https://github.com/sunpy/sunpy.github.io/pull/72)|[Update bootstrap](https://github.com/sunpy/sunpy.github.io/issues/39)|Merged|
+|[Update about.html Community Link updated to matrix](https://github.com/sunpy/sunpy.github.io/pull/71)|Enhancement| Merged|
+|[Update contribute.html link updated to matrix channel](https://github.com/sunpy/sunpy.github.io/pull/68)|Enhancement|Merged|
+|[Update help.html Link updated to matrix ](https://github.com/sunpy/sunpy.github.io/pull/65)|Enhancement|Merged|
 
 
-{|
-| '''Issues Opened '''
-|-
-|* [https://github.com/sunpy/sunpy/issues/2020  reshape_image_to_4d_superpixel array seems broken : #2020]
-|-
-|* [https://github.com/sunpy/sunpy/issues/2031 AttributeError for BufferedIOBase while running python setup.py build_docs -o : #2031]
-|-
-|* [https://github.com/sunpy/sunpy/issues/2033 Spectrogram Attributes not Documented Well #2033]
-|-
-|* [https://github.com/sunpy/sunpy/issues/2053 README badges broken #2053]
-|-
-|* [https://github.com/sunpy/sunpy/issues/2046 Code not showing up in maps.rst for plotting keywords and colormap section #2046]
-|-
-|}
+| Issues Opened
+|:--------------:|
+| [reshape_image_to_4d_superpixel array seems broken : #2020](https://github.com/sunpy/sunpy/issues/2020)
+| [AttributeError for BufferedIOBase while running python setup.py build_docs -o : #2031](https://github.com/sunpy/sunpy/issues/2031)
+|[Spectrogram Attributes not Documented Well #2033](https://github.com/sunpy/sunpy/issues/2033)
+| [README badges broken #2053](https://github.com/sunpy/sunpy/issues/2053)
+|[ Code not showing up in maps.rst for plotting keywords and colormap section #2046](https://github.com/sunpy/sunpy/issues/2046)
+|[Possible Bug in MapcubeAnimator updatefig method](https://github.com/sunpy/sunpy/issues/2444)
 
 ------------
 
@@ -215,8 +216,6 @@ This will lead to a much better and proper code structure.
 Based on the above criteria , the code that's more efficient and provides the correct result will be ported to the sunpy repository.
 
 
-#### Implementation of NAFE (// ?? ask mentors about this)
-
 #### Occult-2 Algorithm Implementation
 
 Coronal loops are immense arches of hot gas on the surface of the Sun, thought to be jets of
@@ -290,14 +289,23 @@ with that of the IDL implementation. Once we get the correct output, we need to 
 sunkit-repository. After this, I will work on documenting the relevant portions of the algorithm along with demonstrated examples. In the end the code needs
 to be thoroughly tested and hence I would provide such tests for the code.
 
-// proposed function pseudocodes
 
 #### Implementation of Image Resampling
 
-// Need to write about this in-detail.
+Image Resampling forms one of the important steps in solar image data analysis, including image co-alignment, perspective re-projection of the solar
+surface.
 
+The following paper introduces a novel method to perform the image resampling method used in solar images. Considering a nxn 2D image, the algorithm first finds out the Jacobian of the output-plane coordinates and then works on calculating the Jacobian's singular values by working on the singular value decomposition. Finally we filter out the noise from the final filter using both the hanning filter and the gausian filter.
 
+Some initial part including the converting solar image data from one coordinate system to another and finally performing interpolation on the data has been performed in this Pull Request [here](https://github.com/astrofrog/reproject/pull/52)
+Much of the implementation of the image resampling has been done in this [Pull Request](https://github.com/astrofrog/reproject/pull/52/files). The current implementation has worked with the interpolation method (bilinear interpolation) as described by the paper.
+The current python implementation has only done with the coordinate transformation from one WCS to another WCS. So the image re-sampling algorithm needs to be implemented by calling specific operations like (calculating the Jacobian, calculating it's singular values and finally the filtering part).
+The current python code has done with a nice cython implementation (with an aim for faster execution) and has implemented both the hanning filter and gaussian filter.
+These functions need to be thoroughly tested first and also checked first against the proposed methodology in the paper for any discrepancy.
+Like for example, the  singular value decomposition function and transpose function needs to be thoroughly tested against simple numpy arrays to check for correct working.
 
+Finally we can implement the main image re-sampling algorithm by using specific functions from the cython implementations like (svd for singular value decomposition, map_coordinates for the entire caculation of the Jacobian of the output coordinate and interpolation).
+Once the algorithm is set up, it needs to be thoroughly tested against known AIA image plots. Finally the entire code will need to be documented with relevant links to the paper describing the operation being done.
 
 #### Optional extras
 
@@ -314,7 +322,6 @@ morphology, which are particularly effective for noise removal.
 
 ### Timeline
 
-// Change it to Sunkit Timeline
 
 | Time Period |  My Work Plan  |
 |:-------------:|:-------------:|
@@ -322,9 +329,17 @@ morphology, which are particularly effective for noise removal.
 |Jun 11 -Jun15|  **Phase 1 Evaluation** - Any documentation that remains for NRGF will be completed. Add tests for NRGF and will try to complete this within Jun 14th.  |
 |Jun 15 - Jul 9| <li> **First Week** Work on removing any potential bugs or issues if any in the implementations of MGN and NRGF. Solve PEP8 issues if any and ensure good code readability. Once the two implementations are all set up and having get them reviewed by mentors, I will get them merged within the first half of the week. Remaining part of the week will be dedicated to studying the OCCULT-2 algorithm from the paper and studying the IDL code side by side.</li> <li> **Second Week** Discuss with mentors for any potential inconsistencies in the IDL code that contradicts with the paper and try to reach to a solution about removing those inconsistencies. Dedicate rest of the week to write the code for OCCULT-2. This would involve working on all the 4 stages of the algorithm as discussed above</li> <li> **Third Week** Work on the implementation of OCCULT-2 and discuss with mentors on potential ways to improve CPU utilization and memory utilization. If approved by mentor I will work on a cython implementation of the code. By the end of the week , I would cross-check with the corresponding IDL output for any inconsistencies, if any.</li> <li>**Fourth Week** First half of the week  will be dedicated to check for any bugs or breaks in the code. Remaining part of the week will be dedicated to updating documentation for the implemented algorithm.  </li>
 |Jul 9 - Jul 13|**Phase 2 Evaluation** Plan to work on adding test coverages for the implemented OCCULT-2 algorithm. Any remaining documentation left if any will be completed by this time.|
-|Jul 13 - August 6 | <li>**First Week** Once the function is set up, I will use the modified function and replace all usage of previous `parse_time` function with the newly designed one. This will require changes to most of the `sunpy.net` modules like `helio`, `vso`. Much of the code in each of these modules will need to be modified a bit in order to tune in to the newly designed function.</li> <li>**Second Week** Work on increasing test coverage wherever its required.</li> <li>**Third Week** Provide a more detailed documentation for the modules using `parse_time` along with support examples for the user to correlate to.|
-|August 6 - 14|**Final Week** - See to if there exist any bugs that was not addressable before. Any pending work or issues will be addressed to during this time|
+|Jul 13 - August 6 | <li>**First Week** Start working on the image resampling algorithm. This will start by working on the part being left by rubendv in the pull request. First of all I plan to discuss with mentors potential discrepancies of the current implemented functions with the paper. Resolve any discrepancies and start working on the algorithm. </li> <li>**Second Week**Create a different function under the python implementation which will call appropriate function under the cython implementation and will perform the image resampling method. Test the called functions like `svd`, `hanning filter` and others and check if any error.</li> <li>**Third Week** Once the function is set up, I plan to write tests for the implemented algorithm by updating in the same Pull Request along with detailed documentation. Keep 3-4 days for writing the tests and the remaining days will be devoted to writing the documentation and any remaining work if any. |
+|August 6 - 14|**Final Week** - Once the main project has been tidied up, this time will be devoted to working on the optional extra for the soft morphological filter. This will involve comparing the IDL code with the paper implementation for any discrepancies. I will devote much of this week to working on the basic structure for the algorithm. |
 
 
+I will try my best to complete the entire project 1-2 weeks before the final week. If time provides, I will start working on the follow **post-gsoc** goals
 
 #### Post GSOC Goals
+
+##### Remaining part of Soft-morphological filter.
+The remaining part of the algorithm will be implemented during this time, along with detailed documentation and testing.
+
+##### Implementation of NAFE
+
+(Will add more detail to it)
